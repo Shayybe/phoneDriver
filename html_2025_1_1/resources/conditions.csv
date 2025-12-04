@@ -1,0 +1,7 @@
+trialSec,xerr,roadWidth,carmxkmh,carmnkmh,numbolders,xlimMn,xlimMx,ylimMn,ylimMx,targ,speedLimits,speedlimitinterval,phoneYsz,phoneX,phoneY,stroopInterval,Cond,stroopSound
+60,0.01,0.25,128.748,16.09,15,-0.3,0.4,-0.55,0.55,targcue.png,"[50, 60, 70]",30,0.4,-0.4,-0.35,10,motorway,1
+60,0.03,0.25,128.748,16.09,15,-0.3,0.4,-0.55,0.55,targcue.png,"[30, 40, 50]",30,0.4,-0.4,-0.35,10,urban,1
+60,0.05,0.25,128.748,16.09,15,-0.3,0.4,-0.55,0.55,targcue.png,"[20, 30]",30,0.4,-0.4,-0.35,10,village,1
+60,0.01,0.25,128.748,16.09,15,-0.3,0.4,-0.55,0.55,targcue.png,"[50, 60, 70]",30,0.4,-0.4,-0.35,60,motorway,1
+60,0.03,0.25,128.748,16.09,15,-0.3,0.4,-0.55,0.55,targcue.png,"[30, 40, 50]",30,0.4,-0.4,-0.35,60,urban,1
+60,0.05,0.25,128.748,16.09,15,-0.3,0.4,-0.55,0.55,targcue.png,"[20, 30]",30,0.4,-0.4,-0.35,60,village,1

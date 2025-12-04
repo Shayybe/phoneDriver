@@ -1,0 +1,2 @@
+trialSec,xerrBlocks,roadWidth,carmxkmh,carmnkmh,numbolders,xlimMn,xlimMx,ylimMn,ylimMx,targ,speedLimits,CondChangeTime,speedlimitinterval,phoneYsz,phoneX,phoneY,stroopInterval,CondBlocks,stroopSound,blockSound,blockMusicFile,musicSec,blockMusicFadeInSec
+5,[0.03],0.25,128.748,16.09,15,-0.3,0.4,-0.55,0.55,targcue.png,"[[20,30,40]]",60,30,0.35,-0.4,-0.33,10,['practice'],0,1,1-minute-of-silence.mp3,60,5

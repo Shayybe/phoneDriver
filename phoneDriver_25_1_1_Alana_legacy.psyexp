@@ -1,0 +1,1480 @@
+﻿<?xml version="1.0" ?>
+<PsychoPy2experiment encoding="utf-8" version="2025.1.1">
+  <Settings>
+    <Param val="use prefs" valType="str" updates="None" name="Audio latency priority"/>
+    <Param val="ptb" valType="str" updates="None" name="Audio lib"/>
+    <Param val="" valType="str" updates="None" name="Completed URL"/>
+    <Param val="auto" valType="str" updates="None" name="Data file delimiter"/>
+    <Param val="u'data/%s_%s' % (expName, expInfo['date'])" valType="code" updates="None" name="Data filename"/>
+    <Param val="True" valType="bool" updates="None" name="Enable Escape"/>
+    <Param val="Thank you for your patience." valType="str" updates="None" name="End Message"/>
+    <Param val="{'': ''}" valType="code" updates="None" name="Experiment info"/>
+    <Param val="True" valType="bool" updates="None" name="Force stereo"/>
+    <Param val="False" valType="bool" updates="None" name="Full-screen window"/>
+    <Param val="html_2025_1_1" valType="str" updates="None" name="HTML path"/>
+    <Param val="" valType="str" updates="None" name="Incomplete URL"/>
+    <Param val="testMonitor" valType="str" updates="None" name="Monitor"/>
+    <Param val="['instructions/Slide1.JPG', 'instructions/Slide2.JPG', 'instructions/Slide2.PNG', 'instructions/Slide3.JPG', 'instructions/Slide4.JPG', 'instructions/Slide5.JPG', 'instructions/Slide6.JPG', 'drivingControl.png', 'car.png', 'conditions.csv', 'conditionsPrac.csv', 'phone.png', 'rock.png']" valType="fileList" updates="None" name="Resources"/>
+    <Param val="False" valType="bool" updates="None" name="Save csv file"/>
+    <Param val="False" valType="bool" updates="None" name="Save excel file"/>
+    <Param val="False" valType="bool" updates="None" name="Save hdf5 file"/>
+    <Param val="False" valType="bool" updates="None" name="Save log file"/>
+    <Param val="True" valType="bool" updates="None" name="Save psydat file"/>
+    <Param val="True" valType="bool" updates="None" name="Save wide csv file"/>
+    <Param val="1" valType="num" updates="None" name="Screen"/>
+    <Param val="False" valType="bool" updates="None" name="Show info dlg"/>
+    <Param val="True" valType="bool" updates="None" name="Show mouse"/>
+    <Param val="height" valType="str" updates="None" name="Units"/>
+    <Param val="2025.1.1" valType="str" updates="None" name="Use version"/>
+    <Param val="[1000, 1000]" valType="code" updates="None" name="Window size (pixels)"/>
+    <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+    <Param val="" valType="str" updates="None" name="backgroundImg"/>
+    <Param val="avg" valType="str" updates="None" name="blendMode"/>
+    <Param val="float" valType="str" updates="None" name="clockFormat"/>
+    <Param val="{'thisRow.t': 'priority.CRITICAL', 'expName': 'priority.LOW'}" valType="dict" updates="None" name="colPriority"/>
+    <Param val="$[0,0,0]" valType="str" updates="None" name="color"/>
+    <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+    <Param val="warning" valType="code" updates="None" name="consoleLoggingLevel"/>
+    <Param val="default" valType="str" updates="None" name="ecSampleRate"/>
+    <Param val="100.1.1.1" valType="str" updates="None" name="elAddress"/>
+    <Param val="FILTER_LEVEL_2" valType="str" updates="None" name="elDataFiltering"/>
+    <Param val="FILTER_LEVEL_OFF" valType="str" updates="None" name="elLiveFiltering"/>
+    <Param val="EYELINK 1000 DESKTOP" valType="str" updates="None" name="elModel"/>
+    <Param val="ELLIPSE_FIT" valType="str" updates="None" name="elPupilAlgorithm"/>
+    <Param val="PUPIL_AREA" valType="str" updates="None" name="elPupilMeasure"/>
+    <Param val="1000" valType="num" updates="None" name="elSampleRate"/>
+    <Param val="False" valType="bool" updates="None" name="elSimMode"/>
+    <Param val="RIGHT_EYE" valType="str" updates="None" name="elTrackEyes"/>
+    <Param val="PUPIL_CR_TRACKING" valType="str" updates="None" name="elTrackingMode"/>
+    <Param val="drivingStudy" valType="str" updates="None" name="expName"/>
+    <Param val="" valType="str" updates="None" name="expVersion"/>
+    <Param val="on Sync" valType="str" updates="None" name="exportHTML"/>
+    <Param val="None" valType="str" updates="None" name="eyetracker"/>
+    <Param val="" valType="code" updates="None" name="frameRate"/>
+    <Param val="Attempting to measure frame rate of screen, please wait..." valType="str" updates="None" name="frameRateMsg"/>
+    <Param val="127.0.0.1" valType="str" updates="None" name="gpAddress"/>
+    <Param val="4242" valType="num" updates="None" name="gpPort"/>
+    <Param val="PsychToolbox" valType="str" updates="None" name="keyboardBackend"/>
+    <Param val="exp" valType="code" updates="None" name="logging level"/>
+    <Param val="True" valType="bool" updates="None" name="measureFrameRate"/>
+    <Param val="('MIDDLE_BUTTON',)" valType="list" updates="None" name="mgBlink"/>
+    <Param val="CONTINUOUS" valType="str" updates="None" name="mgMove"/>
+    <Param val="0.5" valType="num" updates="None" name="mgSaccade"/>
+    <Param val="neon.local" valType="str" updates="None" name="plCompanionAddress"/>
+    <Param val="8080" valType="num" updates="None" name="plCompanionPort"/>
+    <Param val="0.6" valType="num" updates="None" name="plConfidenceThreshold"/>
+    <Param val="" valType="str" updates="None" name="plPupilCaptureRecordingLocation"/>
+    <Param val="127.0.0.1" valType="str" updates="None" name="plPupilRemoteAddress"/>
+    <Param val="50020" valType="num" updates="None" name="plPupilRemotePort"/>
+    <Param val="1000" valType="num" updates="None" name="plPupilRemoteTimeoutMs"/>
+    <Param val="False" valType="bool" updates="None" name="plPupillometryOnly"/>
+    <Param val="psychopy_iohub_surface" valType="str" updates="None" name="plSurfaceName"/>
+    <Param val="1" valType="code" updates="None" name="runMode"/>
+    <Param val="False" valType="bool" updates="None" name="rush"/>
+    <Param val="time" valType="str" updates="None" name="sortColumns"/>
+    <Param val="" valType="str" updates="None" name="tbLicenseFile"/>
+    <Param val="" valType="str" updates="None" name="tbModel"/>
+    <Param val="60" valType="num" updates="None" name="tbSampleRate"/>
+    <Param val="" valType="str" updates="None" name="tbSerialNo"/>
+    <Param val="pyglet" valType="str" updates="None" name="winBackend"/>
+  </Settings>
+  <Routines>
+    <Routine name="partInfo">
+      <RoutineSettingsComponent name="partInfo" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="partInfo" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <ImageComponent name="image_instr1" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="Slide1.JPG" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="image_instr1" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="[1,1]" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <MouseComponent name="mouse" plugin="None">
+        <Param val="" valType="list" updates="constant" name="clickable"/>
+        <Param val="" valType="list" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="any click" valType="str" updates="constant" name="forceEndRoutineOnPress"/>
+        <Param val="mouse" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="constant" name="newClicksOnly"/>
+        <Param val="never" valType="str" updates="None" name="saveMouseState"/>
+        <Param val="name," valType="list" updates="constant" name="saveParamsClickable"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="False" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="mouse onset" valType="str" updates="constant" name="timeRelativeTo"/>
+      </MouseComponent>
+    </Routine>
+    <Routine name="instructions">
+      <RoutineSettingsComponent name="instructions" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="instructions" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="stimuliSetup" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="# stroop 0 is text; stroop 1 is colour; stroop 2 is condition&amp;#10;&amp;#10;stroopStimuli = [[ 'yellow',   'yellow',   'cong'], &amp;#10;                 [ 'green', 'green', 'cong'], &amp;#10;                 [ 'blue',  'blue',  'cong'], &amp;#10;                 [ 'blue',  'green', 'incong'], &amp;#10;                 [ 'yellow',   'blue',  'incong'],&amp;#10;                 [ 'green', 'yellow',   'incong']]&amp;#10;                 &amp;#10;obSizes = [0.05, 0.05]&amp;#10;&amp;#10;# create speaker 'blockMusicSnd'&amp;#10;#deviceManager.addDevice(&amp;#10;#    deviceName='blockMusicBirds',&amp;#10;#    deviceClass='psychopy.hardware.speaker.SpeakerDevice',&amp;#10;#    index='-1',&amp;#10;#    resample='True',&amp;#10;#    latencyClass=1,&amp;#10;#)&amp;#10;&amp;#10;#blockMusicBirds.setSound('beethoven.mp3', secs=trialSec, hamming=True)&amp;#10;" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="stroopStimuli = [[&quot;yellow&quot;, &quot;yellow&quot;, &quot;cong&quot;], [&quot;green&quot;, &quot;green&quot;, &quot;cong&quot;], [&quot;blue&quot;, &quot;blue&quot;, &quot;cong&quot;], [&quot;blue&quot;, &quot;green&quot;, &quot;incong&quot;], [&quot;yellow&quot;, &quot;blue&quot;, &quot;incong&quot;], [&quot;green&quot;, &quot;yellow&quot;, &quot;incong&quot;]];&amp;#10;obSizes = [0.05, 0.05];&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="stimuliSetup" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <ImageComponent name="instructionsImage" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="Slide2.JPG" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="instructionsImage" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(1.0, 1.0)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <CodeComponent name="mousecode" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="chosenCharacter = 'bugs/checker_block40.png'&amp;#10;obSizes = 0.3" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="&amp;#10;mouseClicks = event.Mouse(win=win)&amp;#10;mouseClicks.mouseClock = core.Clock()&amp;#10;mouseClicks.clicked_name = []&amp;#10;&amp;#10;mouseClicks.tStart = None&amp;#10;mouseClicks.tStop = None&amp;#10;mouseClicks.tStartRefresh = None&amp;#10;mouseClicks.tStopRefresh = None&amp;#10;if hasattr(mouseClicks, 'status'):&amp;#10;    mouseClicks.status = NOT_STARTED" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="mouseClicks = new core.Mouse({&amp;#10;    win: psychoJS.window,&amp;#10;  });&amp;#10;mouseClicks.mouseClock = new util.Clock();&amp;#10;mouseClicks.clicked_name = [];&amp;#10;mouseClicks.tStart = null;&amp;#10;mouseClicks.tStop = null;&amp;#10;mouseClicks.tStartRefresh = null;&amp;#10;mouseClicks.tStopRefresh = null;&amp;#10;if ((&quot;status&quot; in mouseClicks)) {&amp;#10;    mouseClicks.status = NOT_STARTED;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Both" valType="str" updates="None" name="Code Type"/>
+        <Param val="buttons = mouseClicks.getPressed()&amp;#10;if sum(buttons) &gt; 0:  # state changed to a new click&amp;#10;    continueRoutine = False&amp;#10;        &amp;#10;" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="buttons = mouseClicks.getPressed();&amp;#10;if ((util.sum(buttons) &gt; 0)) {&amp;#10;    continueRoutine = false;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="mousecode" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <CodeComponent name="JSdeclarations" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="function uniform(min, max) { // min and max included &amp;#10;    return (Math.random() * (max - min)) + min&amp;#10;}&amp;#10;&amp;#10;function any(iterable) {&amp;#10;    for (var index = 0; index &lt; iterable.length; index++) {&amp;#10;        if (iterable[index]) return true;&amp;#10;    }&amp;#10;    return false;&amp;#10;}&amp;#10;&amp;#10;function toDegrees (angle) {&amp;#10;  return angle * (180 / Math.PI);&amp;#10;}&amp;#10;&amp;#10;function toRadians (angle) {&amp;#10;  return angle * (Math.PI / 180);&amp;#10;}&amp;#10;&amp;#10;function shuffle(array) {&amp;#10;  var currentIndex = array.length, temporaryValue, randomIndex;&amp;#10;&amp;#10;  // While there remain elements to shuffle...&amp;#10;  while (0 !== currentIndex) {&amp;#10;&amp;#10;    // Pick a remaining element...&amp;#10;    randomIndex = Math.floor(Math.random() * currentIndex);&amp;#10;    currentIndex -= 1;&amp;#10;&amp;#10;    // And swap it with the current element.&amp;#10;    temporaryValue = array[currentIndex];&amp;#10;    array[currentIndex] = array[randomIndex];&amp;#10;    array[randomIndex] = temporaryValue;&amp;#10;  }&amp;#10;&amp;#10;  return array;&amp;#10;}&amp;#10;&amp;#10;var pattName&amp;#10;var pattNameRed&amp;#10;var pattNameGreen&amp;#10;var obSizes&amp;#10;var numlevels&amp;#10;var nextLevel&amp;#10;var frameTolerance&amp;#10;var x&amp;#10;var y&amp;#10;var tThisFlipGlobal &amp;#10;var chosenCharacter&amp;#10;var frameDur&amp;#10;var instructionsClock&amp;#10;var instructionsImage&amp;#10;var intromouseclick&amp;#10;var chooseCharacterClock&amp;#10;var chooseCharText&amp;#10;var trialIntroClock&amp;#10;var helpTextStim&amp;#10;var clickToBegin&amp;#10;var trialClock&amp;#10;var infoText&amp;#10;var completeClock&amp;#10;var globalClock&amp;#10;var routineTimer&amp;#10;var t&amp;#10;var frameN&amp;#10;var continueRoutine&amp;#10;var gotValidClick&amp;#10;var instructionsComponents&amp;#10;var prevButtonState&amp;#10;var choseCharText&amp;#10;var helpTextStim&amp;#10;var _mouseButtons&amp;#10;var _mouseXYs&amp;#10;var chooseCharacterMouseClick&amp;#10;var charNames&amp;#10;var ra&amp;#10;var rb&amp;#10;var rc&amp;#10;var ca&amp;#10;var cb&amp;#10;var cc&amp;#10;var helpTextStrin&amp;#10;var charLocs&amp;#10;var charObjs&amp;#10;var manualComponents&amp;#10;var chooseCharacterComponents&amp;#10;var buttons&amp;#10;var endRoutineAt&amp;#10;var trials&amp;#10;var currentLoop&amp;#10;var infoTxt&amp;#10;var helpText&amp;#10;var trialIntroComponents&amp;#10;var numTarg&amp;#10;var numDist&amp;#10;var useLeaves&amp;#10;var totalObjects&amp;#10;var keepGoing&amp;#10;var allLocs&amp;#10;var minDist&amp;#10;var allDists&amp;#10;var tooClose&amp;#10;var newX&amp;#10;var newY&amp;#10;var dx&amp;#10;var dy&amp;#10;var noOverlap&amp;#10;var mouseNotified&amp;#10;var mouseClicks&amp;#10;var staticTime&amp;#10;var movingTime&amp;#10;var pauseAfterChangeAndClick&amp;#10;var endRoutineAt&amp;#10;var responseStartTime&amp;#10;var boxX&amp;#10;var boxY&amp;#10;var numClicked&amp;#10;var numCorrectClicked&amp;#10;var targDir&amp;#10;var targVec&amp;#10;var targPos&amp;#10;var targObjs&amp;#10;var targName&amp;#10;var distName&amp;#10;var locIndx&amp;#10;var distDir&amp;#10;var distVec&amp;#10;var distObjs&amp;#10;var locIndx&amp;#10;var distPos&amp;#10;var trialComponents&amp;#10;var responsesDue&amp;#10;var completeComponents&amp;#10;var stimImages = []&amp;#10;var allStimNames&amp;#10;var resourceList&amp;#10;var patterns&amp;#10;var blockSizes&amp;#10;var numTargets&amp;#10;var numDistractors&amp;#10;var leavesOn&amp;#10;var speeds&amp;#10;var backgrounds&amp;#10;var experimentDataSv&amp;#10;var pattNameIndx&amp;#10;var speedIndx&amp;#10;var distNameIndx&amp;#10;var targNameIndx&amp;#10;var levelsIndx&amp;#10;var scoresIndx&amp;#10;var completeIndx&amp;#10;var mainStartPadLevels&amp;#10;var mainStartPadScores&amp;#10;var mainStartPadComplete&amp;#10;var practiceDataSv&amp;#10;var prepracClock&amp;#10;var practrialintroClock&amp;#10;var helpTextStrin_2&amp;#10;var clickToBegin_2&amp;#10;var practrialClock&amp;#10;var backgroundImage_2&amp;#10;var infoText_2&amp;#10;var premainClock&amp;#10;var mainStudytext&amp;#10;var backgroundImage&amp;#10;var sliderResponseClock&amp;#10;var gamerTitle&amp;#10;var gamerSlider&amp;#10;var sportTitle&amp;#10;var sportSlider&amp;#10;var clickToContinueTxt&amp;#10;var clickToContinueTxtMse&amp;#10;var thankyouimage&amp;#10;var experimentData&amp;#10;var infoEndTxt&amp;#10;var isPractice&amp;#10;var prepracComponents&amp;#10;var pracLoop&amp;#10;var currBugName&amp;#10;var currBugNameTarg&amp;#10;var currBugNameDist&amp;#10;var currBugSpeed&amp;#10;var practrialintroComponents&amp;#10;var practrialComponents&amp;#10;&amp;#10;var stroopStimuli&amp;#10;var steerX&amp;#10;var steerY&amp;#10;var steerSz&amp;#10;var signX&amp;#10;var signY&amp;#10;var steerSection&amp;#10;var carX&amp;#10;var carY&amp;#10;var carWid&amp;#10;var carLen&amp;#10;var odometerStr&amp;#10;var odometerColour&amp;#10;var midX&amp;#10;var currPos&amp;#10;var clickableList&amp;#10;var bestIndx&amp;#10;var currDist&amp;#10;var newDist&amp;#10;var prevX&amp;#10;var prevY&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="JSdeclarations" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <CodeComponent name="pyImports" plugin="None">
+        <Param val="import math&amp;#10;from numpy.random import random, randint, normal, shuffle, uniform&amp;#10;from numpy import sin, cos&amp;#10;import copy&amp;#10;" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Both" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="pyImports" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <CodeComponent name="JSresourceListInPython" plugin="None">
+        <Param val="&amp;#10;resourceList = [&amp;#10;    {'name': 'conditionsPrac.csv', 'path': 'resources/conditionsPrac.csv'},&amp;#10;    {'name': 'conditions.csv', 'path': 'resources/conditions.csv'},&amp;#10;    {'name': 'rock.png', 'path': 'resources/rock.png'},&amp;#10;    {'name': 'car.png', 'path': 'resources/car.png'},&amp;#10;    {'name': 'phone.png', 'path': 'resources/phone.png'},&amp;#10;    {'name': 'drivingControl.png', 'path': 'resources/drivingControl.png'},&amp;#10;    {'name': 'mixkit-positive-notification-951.wav', 'path': 'resources/mixkit-positive-notification-951.wav'},&amp;#10;    {'name': 'Slide1.JPG', 'path': 'resources/Slide1.JPG'},   &amp;#10;    {'name': 'Slide2.JPG', 'path': 'resources/Slide2.JPG'},   &amp;#10;    {'name': 'Slide3.JPG', 'path': 'resources/Slide3.JPG'},   &amp;#10;    {'name': 'Slide4.JPG', 'path': 'resources/Slide4.JPG'},   &amp;#10;    {'name': 'Slide5.JPG', 'path': 'resources/Slide5.JPG'},      &amp;#10;    {'name': 'Slide6.JPG', 'path': 'resources/Slide6.JPG'},      &amp;#10;]&amp;#10;&amp;#10;" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="resourceList = [{&quot;name&quot;: &quot;conditionsPrac.csv&quot;, &quot;path&quot;: &quot;resources/conditionsPrac.csv&quot;}, {&quot;name&quot;: &quot;conditions.csv&quot;, &quot;path&quot;: &quot;resources/conditions.csv&quot;}, {&quot;name&quot;: &quot;rock.png&quot;, &quot;path&quot;: &quot;resources/rock.png&quot;}, {&quot;name&quot;: &quot;car.png&quot;, &quot;path&quot;: &quot;resources/car.png&quot;}, {&quot;name&quot;: &quot;phone.png&quot;, &quot;path&quot;: &quot;resources/phone.png&quot;}, {&quot;name&quot;: &quot;drivingControl.png&quot;, &quot;path&quot;: &quot;resources/drivingControl.png&quot;}, {&quot;name&quot;: &quot;mixkit-positive-notification-951.wav&quot;, &quot;path&quot;: &quot;resources/mixkit-positive-notification-951.wav&quot;}, {&quot;name&quot;: &quot;Slide1.JPG&quot;, &quot;path&quot;: &quot;resources/Slide1.JPG&quot;}, {&quot;name&quot;: &quot;Slide2.JPG&quot;, &quot;path&quot;: &quot;resources/Slide2.JPG&quot;}, {&quot;name&quot;: &quot;Slide3.JPG&quot;, &quot;path&quot;: &quot;resources/Slide3.JPG&quot;}, {&quot;name&quot;: &quot;Slide4.JPG&quot;, &quot;path&quot;: &quot;resources/Slide4.JPG&quot;}, {&quot;name&quot;: &quot;Slide5.JPG&quot;, &quot;path&quot;: &quot;resources/Slide5.JPG&quot;}, {&quot;name&quot;: &quot;Slide6.JPG&quot;, &quot;path&quot;: &quot;resources/Slide6.JPG&quot;}];&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="JSresourceListInPython" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="preprac">
+      <RoutineSettingsComponent name="preprac" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="preprac" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="code_4" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="infoEndTxt = &quot;Click Screen To Start A Practice Trial&quot;;&amp;#10;isPractice = true;&amp;#10;firstLoop = true;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="#experimentData = practiceDataSv&amp;#10;infoEndTxt = &quot;Click Screen To Start A Practice Trial&quot;&amp;#10;isPractice = True&amp;#10;firstLoop = True&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="code_4" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <ImageComponent name="prePracImage" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="Slide3.JPG" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="prePracImage" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(1.0, 1.0)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <MouseComponent name="mouseToBeginPrac" plugin="None">
+        <Param val="" valType="list" updates="constant" name="clickable"/>
+        <Param val="" valType="list" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="any click" valType="str" updates="constant" name="forceEndRoutineOnPress"/>
+        <Param val="mouseToBeginPrac" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="constant" name="newClicksOnly"/>
+        <Param val="never" valType="str" updates="None" name="saveMouseState"/>
+        <Param val="name," valType="list" updates="constant" name="saveParamsClickable"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="2" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="False" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="mouse onset" valType="str" updates="constant" name="timeRelativeTo"/>
+      </MouseComponent>
+    </Routine>
+    <Routine name="trial">
+      <RoutineSettingsComponent name="trial" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="trial" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="code" plugin="None">
+        <Param val="#import sys&amp;#10;#def print_to_stderr(*a):&amp;#10;    # Here a is the array holding the objects&amp;#10;    # passed as the argument of the function&amp;#10; #   print(*a, file = sys.stderr)&amp;#10; &amp;#10;frameTolerance = 0.001  # how close to onset before 'same' frame&amp;#10;steerX =  0.35&amp;#10;steerY = -0.35&amp;#10;steerSz = 0.22&amp;#10;&amp;#10;signX = -0.4&amp;#10;signY = 0.42&amp;#10;&amp;#10;joyX =  0.30&amp;#10;joyY = -0.42&amp;#10;joyOpacity = 0&amp;#10;steerSection = steerSz/3&amp;#10;&amp;#10;carX = 0#xlimMn+xlimMx&amp;#10;carY = -0.40&amp;#10;carWid = 0.05&amp;#10;carLen = 0.1&amp;#10;&amp;#10;odometerStr = &quot;&quot;&amp;#10;odometerColour = 'green'" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="frameTolerance = 0.001;&amp;#10;steerX = 0.35;&amp;#10;steerY = (- 0.35);&amp;#10;steerSz = 0.22;&amp;#10;signX = (- 0.4);&amp;#10;signY = 0.42;&amp;#10;joyX = 0.3;&amp;#10;joyY = (- 0.42);&amp;#10;joyOpacity = 0;&amp;#10;steerSection = (steerSz / 3);&amp;#10;carX = 0;&amp;#10;carY = (- 0.4);&amp;#10;carWid = 0.05;&amp;#10;carLen = 0.1;&amp;#10;odometerStr = &quot;&quot;;&amp;#10;odometerColour = &quot;green&quot;;&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="joyX = -0.30&amp;#10;joyY = -0.42&amp;#10;joyOpacity = 0&amp;#10;xerr=0.0" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="joyX = (- 0.3);&amp;#10;joyY = (- 0.42);&amp;#10;joyOpacity = 0;&amp;#10;xerr = 0.0;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="prevClosestMidY = 0;&amp;#10;numLeftRocks = numbolders;&amp;#10;numRightRocks = numbolders;&amp;#10;phoneXsz = (phoneYsz * 0.611);&amp;#10;speedStep = 0.001;&amp;#10;steerStep = 0.01;&amp;#10;odometerStr = (0.0.toString() + &quot;MPH&quot;);&amp;#10;scaleScreenHeight = ((1 / carLen) * 5);&amp;#10;carmxmsec = ((carmxkmh * 1000) / (60 * 60));&amp;#10;carmxaccel = (0.0045 / (1 / frameDur));&amp;#10;maxBoulderSpeed = ((carmxmsec / scaleScreenHeight) / (1 / frameDur));&amp;#10;totalObjects = (numLeftRocks + numRightRocks);&amp;#10;keepGoing = true;&amp;#10;if (firstLoop) {&amp;#10;    firstLoop = false;&amp;#10;    bolderSpeed = 0.001;&amp;#10;    midRoadsX = [];&amp;#10;    midRoadsY = [];&amp;#10;    yGap = ((ylimMx - ylimMn) / numbolders);&amp;#10;    for (var ystep, _pj_c = 0, _pj_a = util.range(numbolders), _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;        ystep = _pj_a[_pj_c];&amp;#10;        midRoadsY.push((ylimMx - (ystep * yGap)));&amp;#10;    }&amp;#10;    leftRocks = [];&amp;#10;    rightRocks = [];&amp;#10;    for (var countNum, _pj_c = 0, _pj_a = util.range(numLeftRocks), _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;        countNum = _pj_a[_pj_c];&amp;#10;        keepGoing = true;&amp;#10;        while (keepGoing) {&amp;#10;            tooClose = false;&amp;#10;            if ((countNum === 0)) {&amp;#10;                midX = uniform(xlimMn, xlimMx);&amp;#10;            } else {&amp;#10;                midX = (uniform((- xerr), xerr) + midRoadsX.slice((- 1))[0]);&amp;#10;            }&amp;#10;            if (((midX + (roadWidth / 2)) &gt; xlimMx)) {&amp;#10;                tooClose = true;&amp;#10;            }&amp;#10;            if (((midX - (roadWidth / 2)) &lt; xlimMn)) {&amp;#10;                tooClose = true;&amp;#10;            }&amp;#10;            if ((tooClose === false)) {&amp;#10;                keepGoing = false;&amp;#10;            }&amp;#10;        }&amp;#10;        midRoadsX.push(midX);&amp;#10;    }&amp;#10;    noOverlap = false;&amp;#10;    mouseNotified = false;&amp;#10;    [x, y] = [null, null];&amp;#10;    gotValidClick = false;&amp;#10;    staticTime = 0;&amp;#10;    endRoutineAt = (trialSec + staticTime);&amp;#10;    responseStartTime = (staticTime * 0.0);&amp;#10;    carX = midRoadsX.slice((- 1))[0];&amp;#10;    numClicked = 0;&amp;#10;    numCorrectClicked = 0;&amp;#10;    leftObjs = [];&amp;#10;    rightObjs = [];&amp;#10;}&amp;#10;numSubConds = CondBlocks.length;&amp;#10;subCondOrda = ([null] * numSubConds);&amp;#10;for (var i, _pj_c = 0, _pj_a = util.range(subCondOrda.length), _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;    i = _pj_a[_pj_c];&amp;#10;    subCondOrda[i] = i;&amp;#10;}&amp;#10;util.shuffle(subCondOrda);&amp;#10;subCondIndx = 0;&amp;#10;util.shuffle(speedLimits[subCondOrda[subCondIndx]]);&amp;#10;speedLimitChange = (responseStartTime + speedlimitinterval);&amp;#10;roadCondChange = (responseStartTime + CondChangeTime);&amp;#10;cond = CondBlocks[subCondOrda[subCondIndx]];&amp;#10;xerr = xerrBlocks[subCondOrda[subCondIndx]];&amp;#10;currSpeeds = speedLimits[subCondOrda[subCondIndx]];&amp;#10;currSpeedLimit = (currSpeeds[0] * 1);&amp;#10;subCondIndx = (subCondIndx + 1);&amp;#10;rockName = &quot;rock.png&quot;;&amp;#10;locIndx = 0;&amp;#10;for (var bNum, _pj_c = 0, _pj_a = util.range(numbolders), _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;    bNum = _pj_a[_pj_c];&amp;#10;    leftObjs.push(new visual.ImageStim({&quot;win&quot;: psychoJS.window, &quot;name&quot;: rockName, &quot;image&quot;: rockName, &quot;mask&quot;: null, &quot;ori&quot;: 0, &quot;pos&quot;: [(midRoadsX[bNum] - (roadWidth / 2)), midRoadsY[bNum]], &quot;size&quot;: obSizes, &quot;color&quot;: [1, 1, 1], &quot;colorSpace&quot;: &quot;rgb&quot;, &quot;opacity&quot;: 1, &quot;flipHoriz&quot;: false, &quot;flipVert&quot;: false, &quot;texRes&quot;: 128, &quot;interpolate&quot;: true, &quot;depth&quot;: 0.0}));&amp;#10;    leftObjs.slice((- 1))[0].clicked = false;&amp;#10;    locIndx = (locIndx + 1);&amp;#10;    rightObjs.push(new visual.ImageStim({&quot;win&quot;: psychoJS.window, &quot;name&quot;: rockName, &quot;image&quot;: rockName, &quot;mask&quot;: null, &quot;ori&quot;: 0, &quot;pos&quot;: [(midRoadsX[bNum] + (roadWidth / 2)), midRoadsY[bNum]], &quot;size&quot;: obSizes, &quot;color&quot;: [1, 1, 1], &quot;colorSpace&quot;: &quot;rgb&quot;, &quot;opacity&quot;: 1, &quot;flipHoriz&quot;: false, &quot;flipVert&quot;: false, &quot;texRes&quot;: 128, &quot;interpolate&quot;: true, &quot;depth&quot;: 0.0}));&amp;#10;    rightObjs.slice((- 1))[0].clicked = false;&amp;#10;    locIndx = (locIndx + 1);&amp;#10;}&amp;#10;for (var thisComponent, _pj_c = 0, _pj_a = leftObjs, _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;    thisComponent = _pj_a[_pj_c];&amp;#10;    thisComponent.tStart = null;&amp;#10;    thisComponent.tStop = null;&amp;#10;    thisComponent.tStartRefresh = null;&amp;#10;    thisComponent.tStopRefresh = null;&amp;#10;    thisComponent.status = NOT_STARTED;&amp;#10;}&amp;#10;for (var thisComponent, _pj_c = 0, _pj_a = rightObjs, _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;    thisComponent = _pj_a[_pj_c];&amp;#10;    thisComponent.tStart = null;&amp;#10;    thisComponent.tStop = null;&amp;#10;    thisComponent.tStartRefresh = null;&amp;#10;    thisComponent.tStopRefresh = null;&amp;#10;    thisComponent.status = NOT_STARTED;&amp;#10;}&amp;#10;mouseClicks.status = NOT_STARTED;&amp;#10;continueRoutine = true;&amp;#10;trialStartedTime = globalClock.getTime({&quot;format&quot;: &quot;float&quot;});&amp;#10;blockSoundVol = ((globalClock.getTime({&quot;format&quot;: &quot;float&quot;}) - trialStartedTime) / blockMusicFadeInSec);&amp;#10;if ((blockSoundVol &gt; 1)) {&amp;#10;    blockSoundVol = 1;&amp;#10;}&amp;#10;blockMusicSnd.setVolume(blockSoundVol);&amp;#10;restartMusicTime = (trialStartedTime + musicSec);&amp;#10;stroopLIVE = false;&amp;#10;stroopTxt = &quot;&quot;;&amp;#10;stroopColour = [(195 / 255), (195 / 255), (195 / 255)];&amp;#10;nextStroopTime = stroopInterval;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="&amp;#10;prevClosestMidY=0&amp;#10;&amp;#10;numLeftRocks  = numbolders&amp;#10;numRightRocks = numbolders&amp;#10;    &amp;#10;phoneXsz = phoneYsz * 0.611&amp;#10;   &amp;#10;speedStep   = 0.001&amp;#10;steerStep   = 0.01&amp;#10;&amp;#10;odometerStr = str(0.0) + &quot;MPH&quot;&amp;#10;&amp;#10;scaleScreenHeight = (1/carLen)*5&amp;#10;&amp;#10;carmxmsec=(carmxkmh*1000)/(60*60)&amp;#10;&amp;#10;# an acceleration of 0.01125 m/sec equivalent to 0-90km/h in 8sec&amp;#10;#carmxaccel=0.01125/(1/frameDur) # 0.00015 @ 75hz&amp;#10;&amp;#10;# an acceleration of 0.01125 m/sec equivalent to 0-90km/h in 20sec&amp;#10;carmxaccel=0.0045/(1/frameDur) # 0.00015 @ 75hz&amp;#10;&amp;#10;&amp;#10;&amp;#10;maxBoulderSpeed = (carmxmsec/scaleScreenHeight)/(1/frameDur)&amp;#10;&amp;#10;# Create random locations&amp;#10;totalObjects = numLeftRocks + numRightRocks&amp;#10;&amp;#10;keepGoing = True&amp;#10;&amp;#10;&amp;#10;if firstLoop:&amp;#10;    firstLoop = False&amp;#10;&amp;#10;    bolderSpeed = 0.001&amp;#10;&amp;#10;    midRoadsX = []&amp;#10;    midRoadsY = []&amp;#10;&amp;#10;    yGap = ((ylimMx-ylimMn)/numbolders);&amp;#10;    for ystep in range(numbolders):&amp;#10;        midRoadsY.append(ylimMx-(ystep*yGap))&amp;#10;&amp;#10;    leftRocks  = []&amp;#10;    rightRocks = []&amp;#10;&amp;#10;    #steerX = (xlimMn+xlimMx)/2&amp;#10;&amp;#10;    for countNum in range(numLeftRocks):&amp;#10;&amp;#10;        keepGoing = True&amp;#10;        while keepGoing:&amp;#10;            tooClose = False&amp;#10;        &amp;#10;            if countNum==0:&amp;#10;                midX = uniform(xlimMn, xlimMx)&amp;#10;            else:&amp;#10;                midX = uniform(-xerr,xerr)+midRoadsX[-1]&amp;#10;&amp;#10;            if (midX+(roadWidth/2))&gt;xlimMx:&amp;#10;                tooClose = True&amp;#10;            if (midX-(roadWidth/2))&lt;xlimMn:&amp;#10;                tooClose = True&amp;#10;&amp;#10;            if tooClose==False:&amp;#10;                keepGoing = False&amp;#10;                &amp;#10;        midRoadsX.append(midX)&amp;#10;&amp;#10;&amp;#10;    #print(midRoadsX)&amp;#10;    #print(midRoadsY)&amp;#10;&amp;#10;    noOverlap = False&amp;#10;    mouseNotified = False&amp;#10;&amp;#10;    x, y = [None, None]&amp;#10;&amp;#10;    # setup some python lists for storing info about the mouseClicks&amp;#10;    gotValidClick = False  # until a click is received&amp;#10;&amp;#10;&amp;#10;    staticTime = 0 # stationary at beginning&amp;#10;    endRoutineAt = trialSec+staticTime # 1 minute timeout&amp;#10;    responseStartTime = staticTime*0.0&amp;#10;&amp;#10;&amp;#10;    #responseStartTime = staticTime+movingTime&amp;#10;    #responseStartTime = 0&amp;#10;&amp;#10;&amp;#10;    carX = midRoadsX[-1]&amp;#10;&amp;#10;    numClicked = 0&amp;#10;    numCorrectClicked = 0&amp;#10;&amp;#10;    leftObjs= []&amp;#10;    rightObjs= []&amp;#10;&amp;#10;    #currBugName currBugNameTarg currBugNameDist&amp;#10;&amp;#10;# it's a new trial so we should shuffle and enforce a new speed limit.&amp;#10;&amp;#10;numSubConds = len(CondBlocks)&amp;#10;&amp;#10;#print('len(CondBlocks)');&amp;#10;#print(len(CondBlocks))&amp;#10;&amp;#10;# Create an empty list of length len&amp;#10;subCondOrda = [None] * numSubConds&amp;#10;for i in range(len(subCondOrda)):&amp;#10;    subCondOrda[i] = i&amp;#10;&amp;#10;shuffle(subCondOrda)&amp;#10;subCondIndx = 0&amp;#10;&amp;#10;#print(subCondOrda)&amp;#10;#print(subCondIndx)&amp;#10;#print(subCondOrda[subCondIndx])&amp;#10;#print(speedLimits)&amp;#10;&amp;#10;shuffle(speedLimits[subCondOrda[subCondIndx]])&amp;#10;&amp;#10;speedLimitChange = responseStartTime + speedlimitinterval # next speed change&amp;#10;roadCondChange   = responseStartTime + CondChangeTime# road type change&amp;#10;&amp;#10;cond           = CondBlocks[subCondOrda[subCondIndx]]&amp;#10;xerr           = xerrBlocks[subCondOrda[subCondIndx]]&amp;#10;&amp;#10;currSpeeds     = speedLimits[subCondOrda[subCondIndx]]&amp;#10;&amp;#10;#print (speedLimits)&amp;#10;currSpeedLimit = currSpeeds[0]*1&amp;#10;#print ('currSpeedLimit')&amp;#10;#print (currSpeedLimit)&amp;#10;subCondIndx=subCondIndx+1&amp;#10;&amp;#10;rockName = 'rock.png'&amp;#10;&amp;#10;locIndx = 0&amp;#10;&amp;#10;for bNum in range(numbolders):&amp;#10;    leftObjs.append(visual.ImageStim(&amp;#10;    win=win,&amp;#10;    name=rockName, &amp;#10;    image=rockName, mask=None,&amp;#10;    ori=0, pos=[midRoadsX[bNum]-(roadWidth/2), midRoadsY[bNum]], size=obSizes,&amp;#10;    color=[1,1,1], colorSpace='rgb', opacity=1,&amp;#10;    flipHoriz=False, flipVert=False,&amp;#10;    texRes=128, interpolate=True, depth=0.0))&amp;#10;    leftObjs[-1].clicked = False    &amp;#10;    locIndx = locIndx + 1&amp;#10;&amp;#10;    rightObjs.append(visual.ImageStim(&amp;#10;    win=win,&amp;#10;    name=rockName, &amp;#10;    image=rockName, mask=None,&amp;#10;    ori=0, pos=[midRoadsX[bNum]+(roadWidth/2), midRoadsY[bNum]], size=obSizes,&amp;#10;    color=[1,1,1], colorSpace='rgb', opacity=1,&amp;#10;    flipHoriz=False, flipVert=False,&amp;#10;    texRes=128, interpolate=True, depth=0.0))&amp;#10;    rightObjs[-1].clicked = False    &amp;#10;    locIndx = locIndx + 1&amp;#10;        &amp;#10;for thisComponent in leftObjs:&amp;#10;    thisComponent.tStart = None&amp;#10;    thisComponent.tStop = None&amp;#10;    thisComponent.tStartRefresh = None&amp;#10;    thisComponent.tStopRefresh = None&amp;#10;    thisComponent.status = NOT_STARTED&amp;#10;&amp;#10;#manualComponents = rightObjs&amp;#10;for thisComponent in rightObjs:&amp;#10;    thisComponent.tStart = None&amp;#10;    thisComponent.tStop = None&amp;#10;    thisComponent.tStartRefresh = None&amp;#10;    thisComponent.tStopRefresh = None&amp;#10;    thisComponent.status = NOT_STARTED        &amp;#10;&amp;#10;&amp;#10;&amp;#10;mouseClicks.status = NOT_STARTED&amp;#10;continueRoutine = True&amp;#10;trialStartedTime = globalClock.getTime(format='float')&amp;#10;&amp;#10;blockSoundVol = (globalClock.getTime(format='float')-trialStartedTime)/blockMusicFadeInSec&amp;#10;if blockSoundVol &gt; 1:&amp;#10;    blockSoundVol = 1&amp;#10;    &amp;#10;blockMusicSnd.setVolume(blockSoundVol) &amp;#10;&amp;#10;restartMusicTime = trialStartedTime + musicSec&amp;#10;&amp;#10;&amp;#10;# start with stroop stuff 'off'&amp;#10;stroopLIVE = False&amp;#10;stroopTxt = &quot;&quot;&amp;#10;stroopColour = [195/255, 195/255, 195/255]&amp;#10;nextStroopTime = stroopInterval&amp;#10;&amp;#10;#thisExp.nextEntry()&amp;#10;&amp;#10;&amp;#10;&amp;#10;&amp;#10;#if blockSound:&amp;#10;#    # keep track of start time/frame for later&amp;#10;#    blockMusicBirds.frameNStart = frameN  # exact frame index&amp;#10;#    blockMusicBirds.tStart = t  # local t and not account for scr refresh&amp;#10;#    blockMusicBirds.tStartRefresh = tThisFlipGlobal  # on global time&amp;#10;#    # add timestamp to datafile&amp;#10;#    thisExp.addData('blockMusicBirds.started', tThisFlipGlobal)&amp;#10;#    # update status&amp;#10;#    blockMusicBirds.status = STARTED&amp;#10;#    blockMusicBirds.setVolume(1.0)       &amp;#10;#    blockMusicBirds.play(when=win)  # sync with win flip&amp;#10;#    blockMusicBirds.setSound(blockMusicFile, secs=trialSec, hamming=True)&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Py" valType="str" updates="None" name="Code Type"/>
+        <Param val="from psychopy.hardware.keyboard import Keyboard&amp;#10;&amp;#10;# Initialize keyboards&amp;#10;stroopKb = Keyboard()&amp;#10;trialKeyPress = Keyboard()&amp;#10;&amp;#10;#currBugName currBugNameTarg currBugNameDist&amp;#10;&amp;#10;# get current time&amp;#10;t = globalClock.getTime(format='float')&amp;#10;tSinceTrial = t-trialStartedTime&amp;#10;&amp;#10;frameN = frameN + 1  # number of completed frames (so 0 is the first frame)&amp;#10;&amp;#10;for bNum in range(numbolders):&amp;#10;    # target not started so make it visible&amp;#10;    if leftObjs[bNum].status == NOT_STARTED and tSinceTrial &gt;= 0.0-frameTolerance:&amp;#10;        # keep track of start time/frame for later&amp;#10;        leftObjs[bNum].tStart = tSinceTrial  # local t and not account for scr refresh&amp;#10;        leftObjs[bNum].frameNStart = frameN  # exact frame index&amp;#10;        leftObjs[bNum].setAutoDraw(True)&amp;#10;       &amp;#10;    if rightObjs[bNum].status == NOT_STARTED and tSinceTrial &gt;= 0.0-frameTolerance:&amp;#10;        # keep track of start time/frame for later&amp;#10;        rightObjs[bNum].tStart = tSinceTrial  # local t and not account for scr refresh&amp;#10;        rightObjs[bNum].frameNStart = frameN  # exact frame index&amp;#10;        rightObjs[bNum].setAutoDraw(True)&amp;#10;&amp;#10;&amp;#10;    # should the target be moving, if so calculate movement and apply&amp;#10;    if tSinceTrial&gt;staticTime:&amp;#10;       currPos = [midRoadsX[bNum]-(roadWidth/2), midRoadsY[bNum]];&amp;#10;       currPos[1] = currPos[1] - bolderSpeed;&amp;#10;       leftObjs[bNum].setPos(currPos, log=False)&amp;#10;&amp;#10;       currPos = [midRoadsX[bNum]+(roadWidth/2), midRoadsY[bNum]]&amp;#10;       currPos[1] = currPos[1] - bolderSpeed;&amp;#10;       rightObjs[bNum].setPos(currPos, log=False)&amp;#10;    &amp;#10;       midRoadsY[bNum] = currPos[1]&amp;#10;&amp;#10;    # off the bottom of the arena?&amp;#10;    if midRoadsY[bNum] &lt; ylimMn:&amp;#10;        &amp;#10;        if bNum==numbolders-1:&amp;#10;            midRoadsY[bNum] = midRoadsY[0] + yGap&amp;#10;            prevX = midRoadsX[0]&amp;#10;        else:&amp;#10;            midRoadsY[bNum] = midRoadsY[bNum+1] + yGap&amp;#10;            prevX = midRoadsX[bNum+1]&amp;#10;&amp;#10;        keepGoing = True&amp;#10;        while keepGoing:&amp;#10;            tooClose = False&amp;#10;        &amp;#10;            newX = uniform(-xerr,xerr)+prevX&amp;#10;&amp;#10;            if (newX+(roadWidth/2))&gt;xlimMx:&amp;#10;                tooClose = True&amp;#10;            if (newX-(roadWidth/2))&lt;xlimMn:&amp;#10;                tooClose = True&amp;#10;            if tooClose==False:&amp;#10;                keepGoing = False&amp;#10;                &amp;#10;        midRoadsX[bNum] = newX&amp;#10;&amp;#10;&amp;#10;# Change the speed limit?&amp;#10;if tSinceTrial&gt;=speedLimitChange:&amp;#10;    shuffle(currSpeeds)&amp;#10;    currSpeedLimit = currSpeeds[0]*1   &amp;#10;&amp;#10;    # next speed change&amp;#10;    speedLimitChange = tSinceTrial + speedlimitinterval&amp;#10;&amp;#10;if tSinceTrial&gt;=roadCondChange:&amp;#10;    subCondIndx=subCondIndx+1&amp;#10;&amp;#10;    if subCondIndx+1&gt;len(subCondOrda):&amp;#10;        if len(subCondOrda)&gt;1:&amp;#10;            currCond = subCondOrda[len(subCondOrda)-1]&amp;#10;            shuffle(subCondOrda)&amp;#10;            while currCond==subCondOrda[0]:&amp;#10;                shuffle(subCondOrda)&amp;#10;        else:&amp;#10;            shuffle(subCondOrda)&amp;#10;        subCondIndx = 0&amp;#10;&amp;#10;    # update xErr, cond, speedlimit...&amp;#10;    cond           = CondBlocks[subCondOrda[subCondIndx]]&amp;#10;    xerr           = xerrBlocks[subCondOrda[subCondIndx]]&amp;#10;    &amp;#10;    currSpeeds     = speedLimits[subCondOrda[subCondIndx]]&amp;#10;    shuffle(currSpeeds)&amp;#10;    currSpeedLimit = currSpeeds[0]*1    &amp;#10;    &amp;#10;    roadCondChange   = tSinceTrial + CondChangeTime# road type change&amp;#10;&amp;#10;&amp;#10;# ========== CAR CONTROL WITH ARROW KEYS ==========&amp;#10;# Check if keyboard is started, if not start it&amp;#10;if trialKeyPress.status == NOT_STARTED and tSinceTrial &gt;= responseStartTime-frameTolerance:&amp;#10;    trialKeyPress.status = STARTED&amp;#10;    trialKeyPress.clock.reset()&amp;#10;&amp;#10;# Get currently pressed keys for car control&amp;#10;if trialKeyPress.status == STARTED:&amp;#10;    keys = trialKeyPress.getKeys(['left','right','up','down'], waitRelease=False)&amp;#10;    &amp;#10;    for key in keys:&amp;#10;        if key.name == 'left':&amp;#10;            carX -= 0.02&amp;#10;        elif key.name == 'right':&amp;#10;            carX += 0.02&amp;#10;        elif key.name == 'up':&amp;#10;            bolderSpeed += 0.002&amp;#10;        elif key.name == 'down':&amp;#10;            bolderSpeed -= 0.002&amp;#10;&amp;#10;    # Clamp speed limits&amp;#10;    if bolderSpeed &lt; 0:&amp;#10;        bolderSpeed = 0&amp;#10;    if bolderSpeed &gt; maxBoulderSpeed:&amp;#10;        bolderSpeed = maxBoulderSpeed&amp;#10;&amp;#10;&amp;#10;# ========== MOUSE CONTROL (original functionality) ==========&amp;#10;responsesDue = mouseClicks.status == NOT_STARTED and tSinceTrial &gt;= responseStartTime-frameTolerance&amp;#10;&amp;#10;if responsesDue:&amp;#10;    &amp;#10;    # keep track of start time/frame for later&amp;#10;    mouseClicks.frameNStart = frameN  # exact frame index&amp;#10;    mouseClicks.tStart = tSinceTrial  # local t and not account for scr refresh&amp;#10;    mouseClicks.status = STARTED&amp;#10;    mouseClicks.mouseClock.reset()&amp;#10;    prevButtonState = mouseClicks.getPressed()  # if button is down already this ISN'T a new click&amp;#10;    mouseNotified=True&amp;#10;    &amp;#10;    &amp;#10;if mouseClicks.status == STARTED:&amp;#10;     joyOpacity = 0&amp;#10;&amp;#10;     buttons = mouseClicks.getPressed()&amp;#10;     if (buttons != prevButtonState) or True:  # button state changed?&amp;#10;&amp;#10;         prevButtonState = buttons&amp;#10;         if sum(buttons) &gt; 0:  # state changed to a new click&amp;#10;&amp;#10;             gotValidClick = False&amp;#10;&amp;#10;             try:&amp;#10;                clickableList = [steeringimage]&amp;#10;             except:&amp;#10;                clickableList = [steeringimage]&amp;#10;            &amp;#10;             mouseClicks.clicked_name = []&amp;#10;             for obj in clickableList:&amp;#10;                if obj.contains(mouseClicks):&amp;#10;                    gotValidClick = True&amp;#10;                    mouseClicks.clicked_name.append(obj.name)  &amp;#10;&amp;#10;             if len(mouseClicks.clicked_name)&gt;0:&amp;#10;&amp;#10;                 if mouseClicks.clicked_name[0]=='steeringimage': # joystick touched&amp;#10;                    &amp;#10;                    mouseXY=mouseClicks.getPos()&amp;#10;&amp;#10;                    joyX = mouseXY[0]&amp;#10;                    joyY = mouseXY[1]&amp;#10;&amp;#10;                    joyXdiff = joyX-steerX&amp;#10;                    joyYdiff = joyY-steerY&amp;#10;                    &amp;#10;                    xResp = joyXdiff/(steerSz/2)&amp;#10;                    &amp;#10;                    if abs(joyYdiff) &gt; 0.02:&amp;#10;                        yResp = joyYdiff/(steerSz/2)&amp;#10;                    else:&amp;#10;                        yResp = 0&amp;#10;                    &amp;#10;                    joyOpacity = 1&amp;#10;                    bolderSpeed = bolderSpeed + (yResp*carmxaccel)&amp;#10;                    carX = carX + (xResp*steerStep)&amp;#10;&amp;#10;             if bolderSpeed&lt;0:&amp;#10;                 bolderSpeed = 0&amp;#10;                 &amp;#10;             if bolderSpeed&gt;maxBoulderSpeed:&amp;#10;                bolderSpeed = maxBoulderSpeed&amp;#10;&amp;#10;&amp;#10;# ========== SPEEDOMETER ==========&amp;#10;metresPerSec = (bolderSpeed*scaleScreenHeight)*(1/frameDur)&amp;#10;mph = metresPerSec *  2.2369;&amp;#10;odometerStr = str(int(mph)) + &quot;MPH&quot;&amp;#10;&amp;#10;odometerColour = 'green'&amp;#10;if int(mph) &gt; currSpeedLimit:&amp;#10;    odometerColour = 'red'&amp;#10;&amp;#10;# Save data about road position relative to middle of the road&amp;#10;for rangeBolderIndx in range(len(midRoadsY)):&amp;#10;    if rangeBolderIndx == 0:&amp;#10;        bestIndx = rangeBolderIndx&amp;#10;        currDist = abs(carY-midRoadsY[rangeBolderIndx])&amp;#10;    else:&amp;#10;        newDist =  abs(carY-midRoadsY[rangeBolderIndx])&amp;#10;        if newDist &lt; currDist:&amp;#10;            currDist = newDist&amp;#10;            bestIndx = rangeBolderIndx&amp;#10;&amp;#10;if prevClosestMidY != bestIndx:&amp;#10;    currCarErr = midRoadsX[bestIndx]-carX&amp;#10;    outOfBounds = False&amp;#10;    if currCarErr&gt;roadWidth/2:&amp;#10;        outOfBounds = True&amp;#10;   &amp;#10;    prevClosestMidY = bestIndx&amp;#10;    thisExp.addData('cond', cond)&amp;#10;    thisExp.addData('xerr', xerr)&amp;#10;    thisExp.addData('currCarX', carX)&amp;#10;    thisExp.addData('leftRock', midRoadsX[bestIndx]-(roadWidth/2))&amp;#10;    thisExp.addData('rightRock',midRoadsX[bestIndx]+(roadWidth/2))&amp;#10;    thisExp.addData('currCarXErr', currCarErr)&amp;#10;    thisExp.addData('outOfBounds',outOfBounds)&amp;#10;    thisExp.addData('trialClock', tSinceTrial)&amp;#10;    thisExp.addData('currMPH', mph)&amp;#10;    thisExp.addData('blockSoundVol', blockSoundVol)&amp;#10;    thisExp.addData('currSpeedLimit',currSpeedLimit)&amp;#10;    thisExp.nextEntry()&amp;#10;&amp;#10;&amp;#10;# ========== STROOP TASK TIMING ==========&amp;#10;if tSinceTrial &gt;= nextStroopTime and stroopLIVE == False:&amp;#10;    shuffle(stroopStimuli)&amp;#10;    stroopTxt = stroopStimuli[0][0]&amp;#10;    stroopColour = stroopStimuli[0][1]&amp;#10;    stroopCond = stroopStimuli[0][2]&amp;#10;    stroopLIVE = True&amp;#10;    stroopStart = tSinceTrial&amp;#10;&amp;#10;    if stroopSound:&amp;#10;        # keep track of start time/frame for later&amp;#10;        notificationSnd.frameNStart = frameN  # exact frame index&amp;#10;        notificationSnd.tStart = t  # local t and not account for scr refresh&amp;#10;        notificationSnd.tStartRefresh = tThisFlipGlobal  # on global time&amp;#10;        # add timestamp to datafile&amp;#10;        thisExp.addData('notificationSnd.started', tThisFlipGlobal)&amp;#10;        # update status&amp;#10;        notificationSnd.status = STARTED&amp;#10;        notificationSnd.setVolume(1.0)       &amp;#10;        notificationSnd.play(when=win)  # sync with win flip&amp;#10;&amp;#10;    thisExp.addData('stroopStart',  stroopStart)&amp;#10;    thisExp.addData('stroopCond',   stroopCond)&amp;#10;    thisExp.addData('stroopTxt',    stroopTxt)&amp;#10;    thisExp.addData('stroopColour', stroopColour)&amp;#10;    thisExp.addData('cond', cond)&amp;#10;&amp;#10;&amp;#10;# ========== STROOP KEYBOARD HANDLING (G, B, Y keys) ==========&amp;#10;# Reset all colors to default first&amp;#10;greenRect.fillColor = 'green'&amp;#10;yellowRect.fillColor = 'yellow'&amp;#10;blueRect.fillColor = 'blue'&amp;#10;&amp;#10;stroopPressed = False&amp;#10;stroopChosen = 'none'&amp;#10;&amp;#10;# Get ALL currently pressed keys for Stroop&amp;#10;stroopKeys = stroopKb.getKeys(['g','y','b'], waitRelease=False)&amp;#10;&amp;#10;# Highlight buttons based on what's currently pressed&amp;#10;for key in stroopKeys:&amp;#10;    k = key.name.lower()&amp;#10;    if k == 'g':&amp;#10;        greenRect.fillColor = 'white'&amp;#10;        stroopChosen = 'green'&amp;#10;        stroopPressed = True&amp;#10;    elif k == 'y':&amp;#10;        yellowRect.fillColor = 'white'&amp;#10;        stroopChosen = 'yellow'&amp;#10;        stroopPressed = True&amp;#10;    elif k == 'b':&amp;#10;        blueRect.fillColor = 'white'&amp;#10;        stroopChosen = 'blue'&amp;#10;        stroopPressed = True&amp;#10;&amp;#10;# Stroop responses by MOUSE (keeping original functionality)&amp;#10;if mouseClicks.isPressedIn(greenRect):&amp;#10;    greenRect.fillColor='white'&amp;#10;    stroopChosen = 'green'&amp;#10;    stroopPressed = True&amp;#10;&amp;#10;if mouseClicks.isPressedIn(yellowRect):&amp;#10;    yellowRect.fillColor='white'&amp;#10;    stroopChosen = 'yellow'&amp;#10;    stroopPressed = True&amp;#10;&amp;#10;if mouseClicks.isPressedIn(blueRect):&amp;#10;    blueRect.fillColor='white'&amp;#10;    stroopChosen = 'blue'&amp;#10;    stroopPressed = True&amp;#10;&amp;#10;&amp;#10;# assess whether the stroop response was correct&amp;#10;if stroopLIVE and stroopPressed:    &amp;#10;    stroopCorrect = stroopChosen==stroopColour&amp;#10;    stroopTime    = tSinceTrial - nextStroopTime&amp;#10;    &amp;#10;    thisExp.addData('stroopCorrect', stroopCorrect)&amp;#10;    thisExp.addData('stroopTime', stroopTime)&amp;#10;    thisExp.addData('stroopChosen', stroopChosen)&amp;#10;    thisExp.addData('currMPH', mph)&amp;#10;    thisExp.addData('currSpeedLimit',currSpeedLimit)&amp;#10;    thisExp.addData('cond', cond)   &amp;#10;    &amp;#10;    stroopLIVE = False&amp;#10;    stroopTxt = &quot;&quot;&amp;#10;    stroopColour = [195/255, 195/255, 195/255]    &amp;#10;    nextStroopTime = tSinceTrial+stroopInterval&amp;#10;&amp;#10;&amp;#10;# fade-up the block music?&amp;#10;blockSoundVol = (globalClock.getTime(format='float')-trialStartedTime)/blockMusicFadeInSec&amp;#10;if blockSoundVol &gt; 1:&amp;#10;    blockSoundVol = 1.0&amp;#10;blockMusicSnd.setVolume(blockSoundVol) &amp;#10;&amp;#10;# Check if music has ended - end routine to move to next condition row&amp;#10;if (globalClock.getTime(format='float') &gt;= restartMusicTime):&amp;#10;    continueRoutine = False&amp;#10;&amp;#10;&amp;#10;if tSinceTrial &gt; endRoutineAt:  # abort routine on response&amp;#10;    continueRoutine = False" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="var _pj;&amp;#10;function _pj_snippets(container) {&amp;#10;    function in_es6(left, right) {&amp;#10;        if (((right instanceof Array) || ((typeof right) === &quot;string&quot;))) {&amp;#10;            return (right.indexOf(left) &gt; (- 1));&amp;#10;        } else {&amp;#10;            if (((right instanceof Map) || (right instanceof Set) || (right instanceof WeakMap) || (right instanceof WeakSet))) {&amp;#10;                return right.has(left);&amp;#10;            } else {&amp;#10;                return (left in right);&amp;#10;            }&amp;#10;        }&amp;#10;    }&amp;#10;    container[&quot;in_es6&quot;] = in_es6;&amp;#10;    return container;&amp;#10;}&amp;#10;_pj = {};&amp;#10;_pj_snippets(_pj);&amp;#10;t = globalClock.getTime({&quot;format&quot;: &quot;float&quot;});&amp;#10;tSinceTrial = (t - trialStartedTime);&amp;#10;frameN = (frameN + 1);&amp;#10;for (var bNum, _pj_c = 0, _pj_a = util.range(numbolders), _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;    bNum = _pj_a[_pj_c];&amp;#10;    if (((leftObjs[bNum].status === NOT_STARTED) &amp;&amp; (tSinceTrial &gt;= (0.0 - frameTolerance)))) {&amp;#10;        leftObjs[bNum].tStart = tSinceTrial;&amp;#10;        leftObjs[bNum].frameNStart = frameN;&amp;#10;        leftObjs[bNum].setAutoDraw(true);&amp;#10;    }&amp;#10;    if (((rightObjs[bNum].status === NOT_STARTED) &amp;&amp; (tSinceTrial &gt;= (0.0 - frameTolerance)))) {&amp;#10;        rightObjs[bNum].tStart = tSinceTrial;&amp;#10;        rightObjs[bNum].frameNStart = frameN;&amp;#10;        rightObjs[bNum].setAutoDraw(true);&amp;#10;    }&amp;#10;    if ((tSinceTrial &gt; staticTime)) {&amp;#10;        currPos = [(midRoadsX[bNum] - (roadWidth / 2)), midRoadsY[bNum]];&amp;#10;        currPos[1] = (currPos[1] - bolderSpeed);&amp;#10;        leftObjs[bNum].setPos(currPos, {&quot;log&quot;: false});&amp;#10;        currPos = [(midRoadsX[bNum] + (roadWidth / 2)), midRoadsY[bNum]];&amp;#10;        currPos[1] = (currPos[1] - bolderSpeed);&amp;#10;        rightObjs[bNum].setPos(currPos, {&quot;log&quot;: false});&amp;#10;        midRoadsY[bNum] = currPos[1];&amp;#10;    }&amp;#10;    if ((midRoadsY[bNum] &lt; ylimMn)) {&amp;#10;        if ((bNum === (numbolders - 1))) {&amp;#10;            midRoadsY[bNum] = (midRoadsY[0] + yGap);&amp;#10;            prevX = midRoadsX[0];&amp;#10;        } else {&amp;#10;            midRoadsY[bNum] = (midRoadsY[(bNum + 1)] + yGap);&amp;#10;            prevX = midRoadsX[(bNum + 1)];&amp;#10;        }&amp;#10;        keepGoing = true;&amp;#10;        while (keepGoing) {&amp;#10;            tooClose = false;&amp;#10;            newX = (uniform((- xerr), xerr) + prevX);&amp;#10;            if (((newX + (roadWidth / 2)) &gt; xlimMx)) {&amp;#10;                tooClose = true;&amp;#10;            }&amp;#10;            if (((newX - (roadWidth / 2)) &lt; xlimMn)) {&amp;#10;                tooClose = true;&amp;#10;            }&amp;#10;            if ((tooClose === false)) {&amp;#10;                keepGoing = false;&amp;#10;            }&amp;#10;        }&amp;#10;        midRoadsX[bNum] = newX;&amp;#10;    }&amp;#10;}&amp;#10;if ((tSinceTrial &gt;= speedLimitChange)) {&amp;#10;    util.shuffle(currSpeeds);&amp;#10;    currSpeedLimit = (currSpeeds[0] * 1);&amp;#10;    speedLimitChange = (tSinceTrial + speedlimitinterval);&amp;#10;}&amp;#10;if ((tSinceTrial &gt;= roadCondChange)) {&amp;#10;    subCondIndx = (subCondIndx + 1);&amp;#10;    if (((subCondIndx + 1) &gt; subCondOrda.length)) {&amp;#10;        if ((subCondOrda.length &gt; 1)) {&amp;#10;            currCond = subCondOrda[(subCondOrda.length - 1)];&amp;#10;            util.shuffle(subCondOrda);&amp;#10;            while ((currCond === subCondOrda[0])) {&amp;#10;                util.shuffle(subCondOrda);&amp;#10;            }&amp;#10;        } else {&amp;#10;            util.shuffle(subCondOrda);&amp;#10;        }&amp;#10;        subCondIndx = 0;&amp;#10;    }&amp;#10;    cond = CondBlocks[subCondOrda[subCondIndx]];&amp;#10;    xerr = xerrBlocks[subCondOrda[subCondIndx]];&amp;#10;    currSpeeds = speedLimits[subCondOrda[subCondIndx]];&amp;#10;    util.shuffle(currSpeeds);&amp;#10;    currSpeedLimit = (currSpeeds[0] * 1);&amp;#10;    roadCondChange = (tSinceTrial + CondChangeTime);&amp;#10;}&amp;#10;responsesDue = ((mouseClicks.status === NOT_STARTED) &amp;&amp; (tSinceTrial &gt;= (responseStartTime - frameTolerance)));&amp;#10;if (responsesDue) {&amp;#10;    mouseClicks.frameNStart = frameN;&amp;#10;    mouseClicks.tStart = tSinceTrial;&amp;#10;    mouseClicks.status = PsychoJS.Status.STARTED;&amp;#10;    mouseClicks.mouseClock.reset();&amp;#10;    prevButtonState = mouseClicks.getPressed();&amp;#10;    mouseNotified = true;&amp;#10;}&amp;#10;if ((mouseClicks.status === PsychoJS.Status.STARTED)) {&amp;#10;    joyOpacity = 0;&amp;#10;    buttons = mouseClicks.getPressed();&amp;#10;    if (((buttons !== prevButtonState) || true)) {&amp;#10;        prevButtonState = buttons;&amp;#10;        if ((util.sum(buttons) &gt; 0)) {&amp;#10;            gotValidClick = false;&amp;#10;            try {&amp;#10;                clickableList = [steeringimage];&amp;#10;            } catch(e) {&amp;#10;                clickableList = [steeringimage];&amp;#10;            }&amp;#10;            mouseClicks.clicked_name = [];&amp;#10;            for (var obj, _pj_c = 0, _pj_a = clickableList, _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;                obj = _pj_a[_pj_c];&amp;#10;                if (obj.contains(mouseClicks)) {&amp;#10;                    gotValidClick = true;&amp;#10;                    mouseClicks.clicked_name.push(obj.name);&amp;#10;                }&amp;#10;            }&amp;#10;            if ((mouseClicks.clicked_name.length &gt; 0)) {&amp;#10;                if ((mouseClicks.clicked_name[0] === &quot;steeringimage&quot;)) {&amp;#10;                    mouseXY = mouseClicks.getPos();&amp;#10;                    joyX = mouseXY[0];&amp;#10;                    joyY = mouseXY[1];&amp;#10;                    joyXdiff = (joyX - steerX);&amp;#10;                    joyYdiff = (joyY - steerY);&amp;#10;                    xResp = (joyXdiff / (steerSz / 2));&amp;#10;                    if ((Math.abs(joyYdiff) &gt; 0.02)) {&amp;#10;                        yResp = (joyYdiff / (steerSz / 2));&amp;#10;                    } else {&amp;#10;                        yResp = 0;&amp;#10;                    }&amp;#10;                    joyOpacity = 1;&amp;#10;                    bolderSpeed = (bolderSpeed + (yResp * carmxaccel));&amp;#10;                    carX = (carX + (xResp * steerStep));&amp;#10;                }&amp;#10;            }&amp;#10;            if ((bolderSpeed &lt; 0)) {&amp;#10;                bolderSpeed = 0;&amp;#10;            }&amp;#10;            if ((bolderSpeed &gt; maxBoulderSpeed)) {&amp;#10;                bolderSpeed = maxBoulderSpeed;&amp;#10;            }&amp;#10;        }&amp;#10;    }&amp;#10;}&amp;#10;if ((trialKeyPress.status === PsychoJS.Status.STARTED)) {&amp;#10;    keys = trialKeyPress.getKeys({&quot;waitRelease&quot;: false});&amp;#10;    if (_pj.in_es6(&quot;left&quot;, keys)) {&amp;#10;        carX -= 0.002;&amp;#10;    }&amp;#10;    if (_pj.in_es6(&quot;right&quot;, keys)) {&amp;#10;        carX += 0.002;&amp;#10;    }&amp;#10;    if (_pj.in_es6(&quot;up&quot;, keys)) {&amp;#10;        bolderSpeed += 0.002;&amp;#10;    }&amp;#10;    if (_pj.in_es6(&quot;down&quot;, keys)) {&amp;#10;        bolderSpeed -= 0.002;&amp;#10;    }&amp;#10;}&amp;#10;metresPerSec = ((bolderSpeed * scaleScreenHeight) * (1 / frameDur));&amp;#10;mph = (metresPerSec * 2.2369);&amp;#10;odometerStr = (Number.parseInt(mph).toString() + &quot;MPH&quot;);&amp;#10;odometerColour = &quot;green&quot;;&amp;#10;if ((Number.parseInt(mph) &gt; currSpeedLimit)) {&amp;#10;    odometerColour = &quot;red&quot;;&amp;#10;}&amp;#10;for (var rangeBolderIndx, _pj_c = 0, _pj_a = util.range(midRoadsY.length), _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;    rangeBolderIndx = _pj_a[_pj_c];&amp;#10;    if ((rangeBolderIndx === 0)) {&amp;#10;        bestIndx = rangeBolderIndx;&amp;#10;        currDist = Math.abs((carY - midRoadsY[rangeBolderIndx]));&amp;#10;    } else {&amp;#10;        newDist = Math.abs((carY - midRoadsY[rangeBolderIndx]));&amp;#10;        if ((newDist &lt; currDist)) {&amp;#10;            currDist = newDist;&amp;#10;            bestIndx = rangeBolderIndx;&amp;#10;        }&amp;#10;    }&amp;#10;}&amp;#10;if ((prevClosestMidY !== bestIndx)) {&amp;#10;    currCarErr = (midRoadsX[bestIndx] - carX);&amp;#10;    outOfBounds = false;&amp;#10;    if ((currCarErr &gt; (roadWidth / 2))) {&amp;#10;        outOfBounds = true;&amp;#10;    }&amp;#10;    prevClosestMidY = bestIndx;&amp;#10;    psychoJS.experiment.addData(&quot;cond&quot;, cond);&amp;#10;    psychoJS.experiment.addData(&quot;xerr&quot;, xerr);&amp;#10;    psychoJS.experiment.addData(&quot;currCarX&quot;, carX);&amp;#10;    psychoJS.experiment.addData(&quot;leftRock&quot;, (midRoadsX[bestIndx] - (roadWidth / 2)));&amp;#10;    psychoJS.experiment.addData(&quot;rightRock&quot;, (midRoadsX[bestIndx] + (roadWidth / 2)));&amp;#10;    psychoJS.experiment.addData(&quot;currCarXErr&quot;, currCarErr);&amp;#10;    psychoJS.experiment.addData(&quot;outOfBounds&quot;, outOfBounds);&amp;#10;    psychoJS.experiment.addData(&quot;trialClock&quot;, tSinceTrial);&amp;#10;    psychoJS.experiment.addData(&quot;currMPH&quot;, mph);&amp;#10;    psychoJS.experiment.addData(&quot;blockSoundVol&quot;, blockSoundVol);&amp;#10;    psychoJS.experiment.addData(&quot;currSpeedLimit&quot;, currSpeedLimit);&amp;#10;    psychoJS.experiment.nextEntry();&amp;#10;}&amp;#10;if (((tSinceTrial &gt;= nextStroopTime) &amp;&amp; (stroopLIVE === false))) {&amp;#10;    util.shuffle(stroopStimuli);&amp;#10;    stroopTxt = stroopStimuli[0][0];&amp;#10;    stroopColour = stroopStimuli[0][1];&amp;#10;    stroopCond = stroopStimuli[0][2];&amp;#10;    stroopLIVE = true;&amp;#10;    stroopStart = tSinceTrial;&amp;#10;    if (stroopSound) {&amp;#10;        notificationSnd.frameNStart = frameN;&amp;#10;        notificationSnd.tStart = t;&amp;#10;        notificationSnd.tStartRefresh = tThisFlipGlobal;&amp;#10;        psychoJS.experiment.addData(&quot;notificationSnd.started&quot;, tThisFlipGlobal);&amp;#10;        notificationSnd.status = PsychoJS.Status.STARTED;&amp;#10;        notificationSnd.setVolume(1.0);&amp;#10;        notificationSnd.play({&quot;when&quot;: psychoJS.window});&amp;#10;    }&amp;#10;    psychoJS.experiment.addData(&quot;stroopStart&quot;, stroopStart);&amp;#10;    psychoJS.experiment.addData(&quot;stroopCond&quot;, stroopCond);&amp;#10;    psychoJS.experiment.addData(&quot;stroopTxt&quot;, stroopTxt);&amp;#10;    psychoJS.experiment.addData(&quot;stroopColour&quot;, stroopColour);&amp;#10;    psychoJS.experiment.addData(&quot;cond&quot;, cond);&amp;#10;}&amp;#10;stroopPressed = false;&amp;#10;stroopChosen = &quot;none&quot;;&amp;#10;if (true) {&amp;#10;    if (mouseClicks.isPressedIn(greenRect)) {&amp;#10;        greenRect.fillColor = &quot;white&quot;;&amp;#10;        stroopChosen = &quot;green&quot;;&amp;#10;        stroopPressed = true;&amp;#10;    } else {&amp;#10;        greenRect.fillColor = &quot;green&quot;;&amp;#10;    }&amp;#10;    if (mouseClicks.isPressedIn(yellowRect)) {&amp;#10;        yellowRect.fillColor = &quot;white&quot;;&amp;#10;        stroopChosen = &quot;yellow&quot;;&amp;#10;        stroopPressed = true;&amp;#10;    } else {&amp;#10;        yellowRect.fillColor = &quot;yellow&quot;;&amp;#10;    }&amp;#10;    if (mouseClicks.isPressedIn(blueRect)) {&amp;#10;        blueRect.fillColor = &quot;white&quot;;&amp;#10;        stroopChosen = &quot;blue&quot;;&amp;#10;        stroopPressed = true;&amp;#10;    } else {&amp;#10;        blueRect.fillColor = &quot;blue&quot;;&amp;#10;    }&amp;#10;}&amp;#10;if ((trialKeyPress.status === PsychoJS.Status.STARTED)) {&amp;#10;    if (_pj.in_es6(&quot;y&quot;, keys)) {&amp;#10;        yellowRect.fillColor = &quot;white&quot;;&amp;#10;        stroopChosen = &quot;yellow&quot;;&amp;#10;        stroopPressed = true;&amp;#10;    } else {&amp;#10;        yellowRect.fillColor = &quot;yellow&quot;;&amp;#10;    }&amp;#10;    if (_pj.in_es6(&quot;g&quot;, keys)) {&amp;#10;        greenRect.fillColor = &quot;white&quot;;&amp;#10;        stroopChosen = &quot;green&quot;;&amp;#10;        stroopPressed = true;&amp;#10;    } else {&amp;#10;        greenRect.fillColor = &quot;green&quot;;&amp;#10;    }&amp;#10;    if (_pj.in_es6(&quot;b&quot;, keys)) {&amp;#10;        blueRect.fillColor = &quot;white&quot;;&amp;#10;        stroopChosen = &quot;blue&quot;;&amp;#10;        stroopPressed = true;&amp;#10;    } else {&amp;#10;        blueRect.fillColor = &quot;blue&quot;;&amp;#10;    }&amp;#10;}&amp;#10;if ((stroopLIVE &amp;&amp; stroopPressed)) {&amp;#10;    stroopCorrect = (stroopChosen === stroopColour);&amp;#10;    stroopTime = (tSinceTrial - nextStroopTime);&amp;#10;    psychoJS.experiment.addData(&quot;stroopCorrect&quot;, stroopCorrect);&amp;#10;    psychoJS.experiment.addData(&quot;stroopTime&quot;, stroopTime);&amp;#10;    psychoJS.experiment.addData(&quot;currMPH&quot;, mph);&amp;#10;    psychoJS.experiment.addData(&quot;currSpeedLimit&quot;, currSpeedLimit);&amp;#10;    psychoJS.experiment.addData(&quot;cond&quot;, cond);&amp;#10;    stroopLIVE = false;&amp;#10;    stroopTxt = &quot;&quot;;&amp;#10;    stroopColour = [(195 / 255), (195 / 255), (195 / 255)];&amp;#10;    nextStroopTime = (tSinceTrial + stroopInterval);&amp;#10;}&amp;#10;blockSoundVol = ((globalClock.getTime({&quot;format&quot;: &quot;float&quot;}) - trialStartedTime) / blockMusicFadeInSec);&amp;#10;if ((blockSoundVol &gt; 1)) {&amp;#10;    blockSoundVol = 1.0;&amp;#10;}&amp;#10;blockMusicSnd.setVolume(blockSoundVol);&amp;#10;if ((globalClock.getTime({&quot;format&quot;: &quot;float&quot;}) &gt; restartMusicTime)) {&amp;#10;    blockMusicSnd.stop();&amp;#10;    blockMusicSnd.seek(0);&amp;#10;    blockMusicSnd.play({&quot;when&quot;: psychoJS.window});&amp;#10;    restartMusicTime = (globalClock.getTime({&quot;format&quot;: &quot;float&quot;}) + musicSec);&amp;#10;}&amp;#10;if ((tSinceTrial &gt; endRoutineAt)) {&amp;#10;    continueRoutine = false;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="stroopLIVE = false;&amp;#10;for (var thisComponent, _pj_c = 0, _pj_a = rightObjs, _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;    thisComponent = _pj_a[_pj_c];&amp;#10;    if ((&quot;setAutoDraw&quot; in thisComponent)) {&amp;#10;        thisComponent.setAutoDraw(false);&amp;#10;    }&amp;#10;}&amp;#10;for (var thisComponent, _pj_c = 0, _pj_a = leftObjs, _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;    thisComponent = _pj_a[_pj_c];&amp;#10;    if ((&quot;setAutoDraw&quot; in thisComponent)) {&amp;#10;        thisComponent.setAutoDraw(false);&amp;#10;    }&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="&amp;#10;#experimentData.append([pattName, pattNameRed, pattNameGreen, storedLevels, storedScores, storedComplete])&amp;#10;#pattNameIndx = 0&amp;#10;#distNameIndx = 1&amp;#10;#targNameIndx = 2&amp;#10;#levelsIndx   = 3 - current stimulus level&amp;#10;#scoresIndx   = 4 - ratio of target to number of target selections, 1 = 100 complete&amp;#10;#completeIndx = 5 - 1 = level complete, 0 = level incomplete&amp;#10;&amp;#10;#experimentData[patNum][scoresIndx].append(numCorrectClicked/numTarg)&amp;#10;#experimentData[patNum][completeIndx].append(numCorrectClicked)&amp;#10;&amp;#10;#if experimentData[patNum][scoresIndx][-1] &gt;= 1:&amp;#10;#    experimentData[patNum][completeIndx].append(1)&amp;#10;#else:&amp;#10;#    experimentData[patNum][completeIndx].append(0)&amp;#10;   &amp;#10;stroopLIVE = False&amp;#10;&amp;#10;#for tNum in range(numTarg):&amp;#10;#    targObjs[tNum].clearTextures()&amp;#10;    &amp;#10;#for dNum in range(numDist):&amp;#10;#    distObjs[dNum].clearTextures()&amp;#10;&amp;#10;       &amp;#10;for thisComponent in rightObjs:&amp;#10;    if hasattr(thisComponent, &quot;setAutoDraw&quot;):&amp;#10;        thisComponent.setAutoDraw(False)&amp;#10;        &amp;#10;for thisComponent in leftObjs:&amp;#10;    if hasattr(thisComponent, &quot;setAutoDraw&quot;):&amp;#10;        thisComponent.setAutoDraw(False)        " valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <ImageComponent name="backgroundImage" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="True" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="background.png" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="backgroundImage" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.92, 0.92)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <TextComponent name="infoText" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="True" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Open Sans" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.02" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="infoText" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(-0.35, -0.45)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$infoTxt" valType="str" updates="set every frame" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <ImageComponent name="steeringimage" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="drivingControl.png" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="steeringimage" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(steerX, steerY)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(steerSz, steerSz)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <ImageComponent name="carimage" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="car.png" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="carimage" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(carX, carY)" valType="list" updates="set every frame" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(carWid, carLen)" valType="list" updates="set every repeat" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <PolygonComponent name="joyLocation" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="red" valType="color" updates="constant" name="fillColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="fillColorSpace"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="red" valType="color" updates="constant" name="lineColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="lineColorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="joyLocation" valType="code" updates="None" name="name"/>
+        <Param val="joyOpacity" valType="num" updates="set every frame" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(joyX, joyY)" valType="list" updates="set every frame" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="circle" valType="str" updates="None" name="shape"/>
+        <Param val="(0.01, 0.01)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <TextComponent name="odometerText" plugin="None">
+        <Param val="$odometerColour" valType="color" updates="set every frame" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Open Sans" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="odometerText" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(-0.4, +0.35)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$odometerStr" valType="str" updates="set every frame" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <PolygonComponent name="redcircle" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="red" valType="color" updates="constant" name="fillColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="fillColorSpace"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="red" valType="color" updates="constant" name="lineColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="lineColorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="redcircle" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(signX, signY)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="circle" valType="str" updates="None" name="shape"/>
+        <Param val="(0.09, 0.09)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="whitecircle" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="white" valType="color" updates="constant" name="fillColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="fillColorSpace"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="white" valType="color" updates="constant" name="lineColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="lineColorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="whitecircle" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(signX, signY)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="circle" valType="str" updates="None" name="shape"/>
+        <Param val="(0.07, 0.07)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <TextComponent name="speedlimittext" plugin="None">
+        <Param val="black" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Open Sans" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.05" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="speedlimittext" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(signX, signY)" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$currSpeedLimit" valType="str" updates="set every frame" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <ImageComponent name="phoneImage" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="phone.png" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="phoneImage" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(phoneX, phoneY)" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(phoneXsz, phoneYsz)" valType="list" updates="set every repeat" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <PolygonComponent name="greenRect" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="green" valType="color" updates="constant" name="fillColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="fillColorSpace"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="green" valType="color" updates="constant" name="lineColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="lineColorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="greenRect" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(phoneX-(phoneXsz/3.2), phoneY-(phoneYsz/2.3))" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(phoneXsz/3.4, phoneYsz/12)" valType="list" updates="set every repeat" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="yellowRect" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="yellow" valType="color" updates="constant" name="fillColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="fillColorSpace"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="yellow" valType="color" updates="constant" name="lineColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="lineColorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="yellowRect" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(phoneX+(phoneXsz/3.2), phoneY-(phoneYsz/2.3))" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(phoneXsz/3.4, phoneYsz/12)" valType="list" updates="set every repeat" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <PolygonComponent name="blueRect" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="blue" valType="color" updates="constant" name="fillColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="fillColorSpace"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="blue" valType="color" updates="constant" name="lineColor"/>
+        <Param val="rgb" valType="str" updates="constant" name="lineColorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="blueRect" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(phoneX, phoneY-(phoneYsz/2.3))" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(phoneXsz/3.4, phoneYsz/12)" valType="list" updates="set every repeat" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <TextComponent name="stroopStringStim" plugin="None">
+        <Param val="$stroopColour" valType="color" updates="set every frame" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Open Sans" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.04" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="stroopStringStim" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="set every repeat" name="ori"/>
+        <Param val="(phoneX, phoneY)" valType="list" updates="set every frame" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$stroopTxt" valType="str" updates="set every frame" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <SoundComponent name="blockMusicSnd" plugin="None">
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="True" valType="bool" updates="constant" name="hamming"/>
+        <Param val="1" valType="code" updates="None" name="latencyClass"/>
+        <Param val="blockMusicSnd" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="str" updates="None" name="resample"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="$blockMusicFile" valType="str" updates="set every repeat" name="sound"/>
+        <Param val="-1" valType="str" updates="None" name="speakerIndex"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="$trialSec" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="constant" name="stopWithRoutine"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="1" valType="num" updates="set every repeat" name="volume"/>
+      </SoundComponent>
+      <SoundComponent name="notificationSnd" plugin="None">
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="True" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="True" valType="bool" updates="constant" name="hamming"/>
+        <Param val="1" valType="code" updates="None" name="latencyClass"/>
+        <Param val="notificationSnd" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="str" updates="None" name="resample"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="mixkit-positive-notification-951.wav" valType="str" updates="set every repeat" name="sound"/>
+        <Param val="-1" valType="str" updates="None" name="speakerIndex"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="2" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="constant" name="stopWithRoutine"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="0" valType="num" updates="set every repeat" name="volume"/>
+      </SoundComponent>
+      <KeyboardComponent name="trialKeyPress" plugin="None">
+        <Param val="'up','down','left','right','g','y','b'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="" valType="str" updates="None" name="deviceLabel"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="trialKeyPress" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="nothing" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="premain">
+      <RoutineSettingsComponent name="premain" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="premain" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="code_5" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="infoEndTxt = &quot;Click Screen To Start A Trial&quot;;&amp;#10;isPractice = false;&amp;#10;firstLoop = true;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="#experimentData = experimentDataSv&amp;#10;infoEndTxt = &quot;Click Screen To Start A Trial&quot;&amp;#10;isPractice = False&amp;#10;firstLoop = True&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="code_5" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <CodeComponent name="mousecodeMain" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="buttons = mouseClicks.getPressed()&amp;#10;if sum(buttons) &gt; 0:  # state changed to a new click&amp;#10;    continueRoutine = False" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="buttons = mouseClicks.getPressed();&amp;#10;if ((util.sum(buttons) &gt; 0)) {&amp;#10;    continueRoutine = false;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="True" valType="bool" updates="None" name="disabled"/>
+        <Param val="mousecodeMain" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <ImageComponent name="preMainImage" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="Slide4.JPG" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="preMainImage" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(1.0, 1.0)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <MouseComponent name="preMainMouse" plugin="None">
+        <Param val="" valType="list" updates="constant" name="clickable"/>
+        <Param val="" valType="list" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="any click" valType="str" updates="constant" name="forceEndRoutineOnPress"/>
+        <Param val="preMainMouse" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="constant" name="newClicksOnly"/>
+        <Param val="never" valType="str" updates="None" name="saveMouseState"/>
+        <Param val="name," valType="list" updates="constant" name="saveParamsClickable"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="2" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="False" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="mouse onset" valType="str" updates="constant" name="timeRelativeTo"/>
+      </MouseComponent>
+    </Routine>
+    <Routine name="sliderResponse">
+      <RoutineSettingsComponent name="sliderResponse" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="True" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="sliderResponse" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="code_8" plugin="None">
+        <Param val="#sliderPositions = [0.3,0.25,0.075,0.025,-0.15,-0.2]&amp;#10;&amp;#10;#sliderPositions = [0.4,0.36,0.19,0.15,-0.02,-0.06,-0.23,-0.27,-0.44]&amp;#10;&amp;#10;&amp;#10;start_value = 0.45+0.04&amp;#10;subtractions = [0.16,0.035]&amp;#10;iterations = 5  # You can change this to control how many times the pattern repeats&amp;#10;&amp;#10;sliderPositions = []&amp;#10;current = start_value&amp;#10;&amp;#10;for _ in range(iterations):&amp;#10;    for s in subtractions:&amp;#10;        current -= s&amp;#10;        sliderPositions.append(round(current, 4))&amp;#10;&amp;#10;#print(sliderPositions)" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="start_value = (0.45 + 0.04);&amp;#10;subtractions = [0.16, 0.035];&amp;#10;iterations = 5;&amp;#10;sliderPositions = [];&amp;#10;current = start_value;&amp;#10;for (var _, _pj_c = 0, _pj_a = util.range(iterations), _pj_b = _pj_a.length; (_pj_c &lt; _pj_b); _pj_c += 1) {&amp;#10;    _ = _pj_a[_pj_c];&amp;#10;    for (var s, _pj_f = 0, _pj_d = subtractions, _pj_e = _pj_d.length; (_pj_f &lt; _pj_e); _pj_f += 1) {&amp;#10;        s = _pj_d[_pj_f];&amp;#10;        current -= s;&amp;#10;        sliderPositions.push(util.round(current, 4));&amp;#10;    }&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="gamerTitle.setPos([0, sliderPositions[0]]);&amp;#10;gamerSlider.pos = [0, sliderPositions[1]];&amp;#10;driverTitle.setPos([0, sliderPositions[2]]);&amp;#10;driverSlider.pos = [0, sliderPositions[3]];&amp;#10;ageTitle.setPos([0, sliderPositions[4]]);&amp;#10;ageSlider.pos = [0, sliderPositions[5]];&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="gamerTitle.setPos((0, sliderPositions[0]))&amp;#10;gamerSlider.pos = [0, sliderPositions[1]]&amp;#10;&amp;#10;driverTitle.setPos((0, sliderPositions[2]))&amp;#10;driverSlider.pos = [0, sliderPositions[3]]&amp;#10;&amp;#10;ageTitle.setPos((0, sliderPositions[4]))&amp;#10;ageSlider.pos = [0, sliderPositions[5]]&amp;#10;" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="code_8" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <TextComponent name="gamerTitle" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="gamerTitle" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, sliderPositions[0])" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="How often do you play computer/console/phone games?" valType="extendedStr" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <SliderComponent name="gamerSlider" plugin="None">
+        <Param val="White" valType="color" updates="constant" name="borderColor"/>
+        <Param val="LightGray" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="Red" valType="color" updates="constant" name="fillColor"/>
+        <Param val="False" valType="bool" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="0" valType="code" updates="constant" name="granularity"/>
+        <Param val="" valType="code" updates="None" name="initVal"/>
+        <Param val="'Never', 'Yearly', 'Monthly', 'Weekly', 'Daily', 'Hourly'" valType="list" updates="constant" name="labels"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="gamerSlider" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, sliderPositions[1])" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="constant" name="readOnly"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.8, 0.02)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="condition" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeHistory"/>
+        <Param val="True" valType="bool" updates="constant" name="storeRating"/>
+        <Param val="True" valType="bool" updates="constant" name="storeRatingTime"/>
+        <Param val="()" valType="list" updates="constant" name="styleTweaks"/>
+        <Param val="['rating']" valType="fixedList" updates="constant" name="styles"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="(0, 1, 2, 3, 4, 5)" valType="list" updates="constant" name="ticks"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </SliderComponent>
+      <TextComponent name="driverTitle" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="driverTitle" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, sliderPositions[2])" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="How many years have you had a drivers licence?" valType="extendedStr" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <SliderComponent name="driverSlider" plugin="None">
+        <Param val="White" valType="color" updates="constant" name="borderColor"/>
+        <Param val="LightGray" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="Red" valType="color" updates="constant" name="fillColor"/>
+        <Param val="False" valType="bool" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="0" valType="code" updates="constant" name="granularity"/>
+        <Param val="" valType="code" updates="None" name="initVal"/>
+        <Param val="'Do not drive', 'A year', '2 years', '5 years', '10 years', 'Decades'" valType="list" updates="constant" name="labels"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="driverSlider" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, sliderPositions[3])" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="constant" name="readOnly"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.8, 0.02)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="condition" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeHistory"/>
+        <Param val="True" valType="bool" updates="constant" name="storeRating"/>
+        <Param val="True" valType="bool" updates="constant" name="storeRatingTime"/>
+        <Param val="()" valType="list" updates="constant" name="styleTweaks"/>
+        <Param val="['rating']" valType="fixedList" updates="constant" name="styles"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="(0, 1, 2, 3, 4, 5)" valType="list" updates="constant" name="ticks"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </SliderComponent>
+      <TextComponent name="ageTitle" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="ageTitle" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, sliderPositions[4])" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="What is your age?" valType="extendedStr" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <SliderComponent name="ageSlider" plugin="None">
+        <Param val="White" valType="color" updates="constant" name="borderColor"/>
+        <Param val="LightGray" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="Red" valType="color" updates="constant" name="fillColor"/>
+        <Param val="False" valType="bool" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="0" valType="code" updates="constant" name="granularity"/>
+        <Param val="" valType="code" updates="None" name="initVal"/>
+        <Param val="'Under 12', '13-15', '16-20', '21-25', '26-40', '41+'" valType="list" updates="constant" name="labels"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="ageSlider" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, sliderPositions[5])" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="constant" name="readOnly"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.8, 0.02)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="condition" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeHistory"/>
+        <Param val="True" valType="bool" updates="constant" name="storeRating"/>
+        <Param val="True" valType="bool" updates="constant" name="storeRatingTime"/>
+        <Param val="()" valType="list" updates="constant" name="styleTweaks"/>
+        <Param val="['rating']" valType="fixedList" updates="constant" name="styles"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="(0, 1, 2, 3, 4, 5)" valType="list" updates="constant" name="ticks"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </SliderComponent>
+      <TextComponent name="genderTitle" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="genderTitle" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, sliderPositions[6])" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Can you share your gender?" valType="extendedStr" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <SliderComponent name="genderSlider" plugin="None">
+        <Param val="White" valType="color" updates="constant" name="borderColor"/>
+        <Param val="LightGray" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="Red" valType="color" updates="constant" name="fillColor"/>
+        <Param val="False" valType="bool" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="False" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="0" valType="code" updates="constant" name="granularity"/>
+        <Param val="" valType="code" updates="None" name="initVal"/>
+        <Param val="'Male', 'Female', 'Non-binary', 'Prefer not to say'" valType="list" updates="constant" name="labels"/>
+        <Param val="0.03" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="genderSlider" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, sliderPositions[7])" valType="list" updates="set every repeat" name="pos"/>
+        <Param val="False" valType="bool" updates="constant" name="readOnly"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.8, 0.02)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="condition" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeHistory"/>
+        <Param val="True" valType="bool" updates="constant" name="storeRating"/>
+        <Param val="True" valType="bool" updates="constant" name="storeRatingTime"/>
+        <Param val="()" valType="list" updates="constant" name="styleTweaks"/>
+        <Param val="['rating']" valType="fixedList" updates="constant" name="styles"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="(0, 1, 2, 3)" valType="list" updates="constant" name="ticks"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </SliderComponent>
+      <TextComponent name="clickToContinueTxt" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.03" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="clickToContinueTxt" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, -0.4)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="- Click to continue -" valType="extendedStr" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <MouseComponent name="clickToContinueTxtMse" plugin="None">
+        <Param val="clickToContinueTxt" valType="list" updates="constant" name="clickable"/>
+        <Param val="" valType="list" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="valid click" valType="str" updates="constant" name="forceEndRoutineOnPress"/>
+        <Param val="clickToContinueTxtMse" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="constant" name="newClicksOnly"/>
+        <Param val="never" valType="str" updates="None" name="saveMouseState"/>
+        <Param val="name," valType="list" updates="constant" name="saveParamsClickable"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="False" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="mouse onset" valType="str" updates="constant" name="timeRelativeTo"/>
+      </MouseComponent>
+    </Routine>
+    <Routine name="complete">
+      <RoutineSettingsComponent name="complete" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="complete" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <ImageComponent name="thankyouimage" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="Slide6.JPG" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="thankyouimage" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(0.95, 0.95)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <CodeComponent name="lastMouseClick" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="mouseClicks.status = PsychoJS.Status.STARTED;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="mouseClicks.status = STARTED" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="# end when mouse clicked&amp;#10;&amp;#10;if mouseClicks.status == STARTED and t &gt; 1.0:  # only update if started and not finished!&amp;#10;    buttons = mouseClicks.getPressed()&amp;#10;    if sum(buttons) &gt; 0:  # state changed to a new click&amp;#10;        # check if the mouse was inside our 'clickable' objects&amp;#10;        continueRoutine = False" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="if (((mouseClicks.status === PsychoJS.Status.STARTED) &amp;&amp; (t &gt; 1.0))) {&amp;#10;    buttons = mouseClicks.getPressed();&amp;#10;    if ((util.sum(buttons) &gt; 0)) {&amp;#10;        continueRoutine = false;&amp;#10;    }&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="lastMouseClick" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="drivingComplete">
+      <RoutineSettingsComponent name="drivingComplete" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="drivingComplete" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <ImageComponent name="drivingcompleteimage" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="$[1,1,1]" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="bool" updates="constant" name="flipHoriz"/>
+        <Param val="False" valType="bool" updates="constant" name="flipVert"/>
+        <Param val="Slide5.JPG" valType="file" updates="constant" name="image"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="" valType="str" updates="constant" name="mask"/>
+        <Param val="drivingcompleteimage" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="(1.0, 1.0)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="128" valType="num" updates="constant" name="texture resolution"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+      </ImageComponent>
+      <MouseComponent name="drivingcompleteclick" plugin="None">
+        <Param val="" valType="list" updates="constant" name="clickable"/>
+        <Param val="" valType="list" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="any click" valType="str" updates="constant" name="forceEndRoutineOnPress"/>
+        <Param val="drivingcompleteclick" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="constant" name="newClicksOnly"/>
+        <Param val="on click" valType="str" updates="None" name="saveMouseState"/>
+        <Param val="name," valType="list" updates="constant" name="saveParamsClickable"/>
+        <Param val="False" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="False" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="mouse onset" valType="str" updates="constant" name="timeRelativeTo"/>
+      </MouseComponent>
+    </Routine>
+  </Routines>
+  <Flow>
+    <Routine name="partInfo"/>
+    <Routine name="instructions"/>
+    <Routine name="preprac"/>
+    <LoopInitiator loopType="TrialHandler" name="pracLoop">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="[OrderedDict([('trialSec', 60), ('xerrBlocks', [0.03]), ('roadWidth', 0.25), ('carmxkmh', 128.748), ('carmnkmh', 16.09), ('numbolders', 15), ('xlimMn', -0.3), ('xlimMx', 0.4), ('ylimMn', -0.55), ('ylimMx', 0.55), ('targ', 'targcue.png'), ('speedLimits', [[20, 30, 40]]), ('speedlimitinterval', 30), ('phoneYsz', 0.35), ('phoneX', -0.4), ('phoneY', -0.33), ('stroopInterval', 10), ('CondBlocks', ['practice']), ('stroopSound', 0), ('blockSound', 1), ('blockMusicFile', '1-minute-of-silence.mp3')])]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="conditionsPrac.csv" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="False" valType="bool"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="num"/>
+      <Param name="name" updates="None" val="pracLoop" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="trial"/>
+    <LoopTerminator name="pracLoop"/>
+    <Routine name="premain"/>
+    <LoopInitiator loopType="TrialHandler" name="condLoopMain">
+      <Param name="Selected rows" updates="None" val="" valType="str"/>
+      <Param name="conditions" updates="None" val="[OrderedDict([('trialSec', np.int64(240)), ('xerrBlocks', [0.01, 0.03, 0.05]), ('roadWidth', np.float64(0.25)), ('carmxkmh', np.float64(128.748)), ('carmnkmh', np.float64(16.09)), ('numbolders', np.int64(15)), ('xlimMn', np.float64(-0.3)), ('xlimMx', np.float64(0.4)), ('ylimMn', np.float64(-0.55)), ('ylimMx', np.float64(0.55)), ('targ', 'targcue.png'), ('speedLimits', [[50, 60, 70], [30, 40, 50], [20, 30]]), ('CondChangeTime', np.int64(40)), ('speedlimitinterval', np.int64(30)), ('phoneYsz', np.float64(0.35)), ('phoneX', np.float64(-0.4)), ('phoneY', np.float64(-0.33)), ('stroopInterval', np.int64(10)), ('CondBlocks', ['motorway', 'urban', 'village']), ('stroopSound', np.int64(0)), ('blockSound', np.int64(1)), ('blockMusicFile', 'fastMusic.mp3'), ('musicSec', np.int64(60)), ('blockMusicFadeInSec', np.int64(10))]), OrderedDict([('trialSec', np.int64(240)), ('xerrBlocks', [0.01, 0.03, 0.05]), ('roadWidth', np.float64(0.25)), ('carmxkmh', np.float64(128.748)), ('carmnkmh', np.float64(16.09)), ('numbolders', np.int64(15)), ('xlimMn', np.float64(-0.3)), ('xlimMx', np.float64(0.4)), ('ylimMn', np.float64(-0.55)), ('ylimMx', np.float64(0.55)), ('targ', 'targcue.png'), ('speedLimits', [[50, 60, 70], [30, 40, 50], [20, 30]]), ('CondChangeTime', np.int64(40)), ('speedlimitinterval', np.int64(30)), ('phoneYsz', np.float64(0.35)), ('phoneX', np.float64(-0.4)), ('phoneY', np.float64(-0.33)), ('stroopInterval', np.int64(10)), ('CondBlocks', ['motorway', 'urban', 'village']), ('stroopSound', np.int64(0)), ('blockSound', np.int64(1)), ('blockMusicFile', 'chillMusic.mp3'), ('musicSec', np.int64(60)), ('blockMusicFadeInSec', np.int64(10))])]" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="conditions.csv" valType="file"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="False" valType="bool"/>
+      <Param name="loopType" updates="None" val="sequential" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="num"/>
+      <Param name="name" updates="None" val="condLoopMain" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="trial"/>
+    <LoopTerminator name="condLoopMain"/>
+    <Routine name="drivingComplete"/>
+    <Routine name="sliderResponse"/>
+    <Routine name="complete"/>
+  </Flow>
+</PsychoPy2experiment>

@@ -1,0 +1,2 @@
+trialSec,xerr,roadWidth,carmxkmh,carmnkmh,numbolders,xlimMn,xlimMx,ylimMn,ylimMx,targ,speedLimits,speedlimitinterval,phoneYsz,phoneX,phoneY,stroopInterval,Cond,stroopSound,blockSound,blockFile
+60,0.03,0.25,128.748,16.09,15,-0.3,0.4,-0.55,0.55,targcue.png,"[20,30,40]",30,0.35,-0.4,-0.33,10,practice,0,1,music1.wav
